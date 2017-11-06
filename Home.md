@@ -4,6 +4,8 @@ OptiKeyMinecraft is a project that allows you to play Minecraft using only eye c
 
 OptiKeyMinecraft is developed by [SpecialEffect](http://www.specialeffect.org.uk/), a UK based charity which uses video games and technology to enhance the quality of life of people with disabilities. The project is entirely open-source and free to use for anyone with a Minecraft account. 
 
+OptiKeyMinecraft is unofficial and not approved or endorsed by Minecraft.
+
 ## System Requirements
 - You need a Windows PC running at least Windows 7.
 - Your computer must have the minimum spec for Minecraft: [Minecraft requirements](https://help.mojang.com/customer/en/portal/articles/325948-minecraft-system-requirements) 
