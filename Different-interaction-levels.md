@@ -5,9 +5,9 @@ If you can use eye gaze to select a square button that about 1/4 of the height o
 - mine and explore underground
 - attack monsters and animals
 
-For this level, you should use the **Minecraft Intro** keyboard from within OptiKeyMinecraft. 
+For this level, you should start by using the **Minecraft Intro** keyboard from within OptiKeyMinecraft. This has two pages, with 5 keys each. 
 
-Once you're familiar with all of the above features, you can upgrade to use extra keyboards which unlocks riding minecarts and boats, and very basic building without inventory control (you can only use the items in your hotbar). For this, use the **Minecraft Intro++** keyboard.
+If you're comfortable using the **Minecraft Intro** keyboard, but you're not able to use the smaller keys from the **Minecraft Intermediate** keyboard, then you can find extra functionality in the **Minecraft Intro++** keyboard which unlocks riding minecarts and boats, and very basic building without inventory control (you can only use the items in your hotbar). This includes additional pages of extra keys, which may be difficult to navigate if you're not already comfortable playing OptiKeyMinecraft. 
 
 ### Intermediate interaction
 If you can use eye gaze to select medium-sized buttons, you unlock more building functionality and inventory control (selecting items to build with) using the **Minecraft Intermediate** keyboard.
