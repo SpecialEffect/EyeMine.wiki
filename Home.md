@@ -14,22 +14,16 @@ OptiKeyMinecraft is developed by [SpecialEffect](http://www.specialeffect.org.uk
 ## Access requirements
 OptiKeyMinecraft is designed to provide access to Minecraft for a wide range of abilities. It is currently targeted at 3 different levels of eye-gaze access, and users can move up through the levels as they progress. 
 
-### Basic interaction
-If you can use eye gaze to select a square button that about 1/4 of the height of your monitor, then you're good to go! You should be able to:
-- explore a Minecraft world, by walking and flying around
+If you can use eye gaze to select a square button that is about 1/4 of the height of your monitor, then you're good to go! 
+You should be able to:
+- explore a (creative) Minecraft world, by walking and flying around
 - mine and explore underground
 - attack monsters and animals
 
-For this level, you should use the **Minecraft Intro** keyboard from within OptiKeyMinecraft. 
+If you are able to use eye gaze to select smaller buttons, you can work your way through the more advanced versions to unlock functionality including:
+- riding minecarts and boats
+- building things
+- selecting items from your inventory 
+- chatting
 
-Once you're familiar with all of the above features, you can upgrade to use extra keyboards which unlocks riding minecarts and boats, and very basic building without inventory control (you can only use the items in your hotbar). For this, use the **Minecraft Intro++** keyboard.
-
-### Intermediate interaction
-If you can use eye gaze to select medium-sized buttons, you unlock more building functionality and inventory control (selecting items to build with) using the **Minecraft Intermediate** keyboard.
-
-### Advanced interaction
-If you can use eye gaze to select much smaller buttons, the **Minecraft Advanced** keyboard provides more streamlined inventory control, including searching for items and quick selection. If you can directly control the mouse cursor for mouse clicks this gets even faster; but everything can be done just by selecting keys. You can also access a chat keyboard for playing with friends. (see [Multiplayer]() for more information).
-
-### Expert interaction
-Most of our users play only in Minecraft Creative Mode, where monsters can't kill you and you have access to any building material you want. If you're feeling ambitious, it is possible to use OptiKeyMinecraft to pit your skills against [Minecraft Survival Mode](), where you have to mine all your materials, find food and keep yourself safe from monsters. This requires that you can use the smallest buttons shown above, and that you can interact quickly with the game. 
-
+For more information, see [Different interaction levels](Different-interaction-levels)
