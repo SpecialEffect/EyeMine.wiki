@@ -1,15 +1,17 @@
 There are a few different elements that need to be installed before you can get up and running with eye-controlled Minecraft. Install the following programs in the order described.
 
+Note that you require an internet connection for some parts of this installation process.
+
 # Minecraft
 Install Minecraft:Java Edition from the [Minecraft download page](https://minecraft.net/en-us/download/). You will also need to buy an account, if you don't already have one. This can be purchased at the [Minecraft homepage](https://minecraft.net/en-us/) or from your favourite game retailer.
 
 ## Installation notes
 - Download and run the installer
-- Wait until all parts have finished running, and you are presented with a login screen to the Minecraft Launcher. 
 - If the installer asked you to install Java, restart your computer after installation has finished and then continue the instructions.
+- Wait until all parts have finished running, and you are presented with a login screen to the Minecraft Launcher. 
 - Close the Minecraft Launcher before continuing
 
-Before continuing these instructions, you need to download the latest installer .zip from the DOWNLOAD link at the right hand side of this page. Unzip the downloaded file by double clicking on it. You will need the files in this folder for the next steps.
+Before continuing these instructions, you need to download the latest installer .zip from the DOWNLOAD link at the right hand side of this page. Unzip the downloaded file by right clicking on it and selecting "Extract all". You will need the files in the resulting folder for the next steps.
 
 # Minecraft Forge
 OptiKeyMinecraft uses a custom mod to make changes to Minecraft. For this to work, you need to install Minecraft Forge, v1.11.2. 
