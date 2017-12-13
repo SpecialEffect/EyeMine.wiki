@@ -9,20 +9,20 @@ Install Minecraft:Java Edition from the [Minecraft download page](https://minecr
 - If the installer asked you to install Java, restart your computer after installation has finished and then continue the instructions.
 - Close the Minecraft Launcher before continuing
 
+Before continuing these instructions, you need to download the latest installer .zip from the DOWNLOAD link at the right hand side of this page. Unzip the downloaded file by double clicking on it. You will need the files in this folder for the next steps.
+
 # Minecraft Forge
-OptiKeyMinecraft uses a custom mod to make changes to Minecraft. For this to work, you need to install Minecraft Forge, v1.11.2. The installer is bundled in the OptiKeyMinecraft download folder, which you get from the **Download** link on the right hand side of this page. 
+OptiKeyMinecraft uses a custom mod to make changes to Minecraft. For this to work, you need to install Minecraft Forge, v1.11.2. 
 
 ## Installation notes
+- Open the OptiKeyMinecraft folder you just downloaded/unzipped 
 - Run the installer _forge-1.11.2-13.20.0.2228-installer-win.exe_
 - Select "Install client" when prompted
 
-# OptiKeyMinecraft
-Download the latest installer .zip from the DOWNLOAD link at the right hand side of this page. Unzip the downloaded file by double clicking on it. There are two steps to this installation
-
-## Eye Gaze mods and custom setup
+# Eye Gaze mods and custom setup
 This will install the EyeGaze mod, set some defaults for Minecraft and install some sample worlds for you to get playing with. If you are already an advanced minecraft user, see [Advanced Minecraft Installation](Advanced-Minecraft-Installation) for a more custom installation. 
 
-### Installation notes
+## Installation notes
 - Open the OptiKeyMinecraft folder you just downloaded/unzipped 
 - Run _install_specialeffect_mods.bat_
 - Once the installation has completed, launch Minecraft from your Desktop. 
@@ -30,10 +30,10 @@ This will install the EyeGaze mod, set some defaults for Minecraft and install s
 - **Important!** Do not click the big green "Play" button yet! Click the small arrow on the right of the Play button and select "forge". Now click "Play" and the modded version of Minecraft will be launched. 
 - When Minecraft has loaded, click on "Mods" and scroll down the list. If you can see several mods with "SpecialEffect" in the name, your installation has been successful!
 
-## OptiKeyMinecraft
+# OptiKeyMinecraft
 Finally, you need to install OptiKeyMinecraft itself, which gives you eye-controlled keyboards you can use to play the modded version of Minecraft.
 
-### Installation notes
+## Installation notes
 - Open the OptiKeyMinecraft folder you just downloaded/unzipped 
 - Run the installer, _SetupOptiKeyMinecraftV1.0.1.exe_
 - Follow the instructions at [Setting up your eyetracker](Setting-up-your-eyetracker) to configure OptiKey for your eye tracker.
