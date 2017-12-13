@@ -17,7 +17,7 @@ OptiKeyMinecraft uses a custom mod to make changes to Minecraft. For this to wor
 - Select "Install client" when prompted
 
 # Eye Gaze mods and custom setup
-This will install the EyeGaze mod, set some defaults for Minecraft and install some sample worlds for you to get playing with. If you are an advanced user, see [Advanced Minecraft Installation](Advanced-Minecraft-Installation) for a more custom installation. 
+This will install the EyeGaze mod, set some defaults for Minecraft and install some sample worlds for you to get playing with. If you are already an advanced minecraft user, see [Advanced Minecraft Installation](Advanced-Minecraft-Installation) for a more custom installation. 
 
 ## Installation notes
 - Go into the ModInstaller folder of the OptiKeyMinecraft download
@@ -32,7 +32,7 @@ Finally, you need to install OptiKeyMinecraft, which gives you eye-controlled ke
 
 ## Installation notes
 - Run the installer, _SetupOptiKeyMinecraftV1.0.1.exe_
-- Follow the instructions at [OptiKey setup](OptiKey-setup) to configure OptiKey for your eye tracker.
+- Follow the instructions at [OptiKeyMinecraft setup](OptiKeyMinecraft-setup) to configure OptiKey for your eye tracker.
 
 
 
