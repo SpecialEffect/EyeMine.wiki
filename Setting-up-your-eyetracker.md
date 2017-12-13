@@ -1,4 +1,4 @@
-OptiKeyMinecraft supports a range of eye trackers. Each eye tracker will have it's own installation and setup process. See the full list of [supported eye-trackers](Supported-eye-trackers).
+OptiKeyMinecraft supports a range of eye trackers. Each eye tracker will have its own installation and setup process. See the full list of [supported eye-trackers](Supported-eye-trackers).
 
 1. Connect your tracker and start the tracker's application(s) as required (e.g. for TheEyeTribe you would start the client and server applications). 
 
