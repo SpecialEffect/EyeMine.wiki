@@ -1,4 +1,4 @@
-There are a few different elements that need to be installed before you can get up and running with eye-controlled Minecraft. Install the following programs in order...
+There are a few different elements that need to be installed before you can get up and running with eye-controlled Minecraft. Install the following programs in the order described.
 
 # Minecraft
 Install Minecraft:Java Edition from the [Minecraft download page](https://minecraft.net/en-us/download/). You will also need to buy an account, if you don't already have one. This can be purchased at the [Minecraft homepage](https://minecraft.net/en-us/) or from your favourite game retailer.
