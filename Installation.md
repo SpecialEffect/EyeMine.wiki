@@ -32,7 +32,7 @@ Finally, you need to install OptiKeyMinecraft, which gives you eye-controlled ke
 
 ## Installation notes
 - Run the installer, _SetupOptiKeyMinecraftV1.0.1.exe_
-- Follow the instructions at [OptiKeyMinecraft setup](OptiKeyMinecraft-setup) to configure OptiKey for your eye tracker.
+- Follow the instructions at [Setting up your eyetracker](Setting-up-your-eyetracker) to configure OptiKey for your eye tracker.
 
 
 
