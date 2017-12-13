@@ -8,18 +8,18 @@ Detailed instructions for selected eye trackers:
 For any other supported eye trackers, the general process for setting up an eye tracker is given below. 
 Connect your tracker and start the tracker's application(s) as required (e.g. for TheEyeTribe you would start the client and server applications).
 
-* Complete any initial setup to get the tracker up and running. Usually this involves getting yourself/your tracker/your screen in the correct position and competing a calibration. Some trackers (such as the Tobii EyeX) store user profiles so you do not need to complete a calibration every time.
+1. Complete any initial setup to get the tracker up and running. Usually this involves getting yourself/your tracker/your screen in the correct position and competing a calibration. Some trackers (such as the Tobii EyeX) store user profiles so you do not need to complete a calibration every time.
 
-* Once it's tracking your eyes reliably start OptiKey.
+2. Once it's tracking your eyes reliably start OptiKey.
 
-* If this is the first time you have used your eye tracker with OptiKey you will need to tell OptiKey which device you want to use. Open OptiKey's Management Console (with OptiKey focussed press ALT + M) and select the "Pointing & Selecting" tab.
+3. If this is the first time you have used your eye tracker with OptiKey you will need to tell OptiKey which device you want to use. Open OptiKey's Management Console (with OptiKey focussed press ALT + M) and select the "Pointing & Selecting" tab.
 
-* Change the "Source" (under "Pointing") to your tracking device.
+4. Change the "Source" (under "Pointing") to your tracking device.
 
-* Leave the "Key selection source" and "Point selection source" set to "Fixation" for now. 
+5. Leave the "Key selection source" and "Point selection source" set to "Fixation" for now. 
 
-* Click "OK" to save your changes. OptiKey may need to restart, but your changes will be saved.
+6. Click "OK" to save your changes. OptiKey may need to restart, but your changes will be saved.
 
-* When OptiKey starts up again it will be listening to your eye tracker so try looking around rather than using the mouse cursor to make key selections.
+7. When OptiKey starts up again it will be listening to your eye tracker so try looking around rather than using the mouse cursor to make key selections.
 
 N.B. OptiKey will attempt to use your eye tracking device every time you run it from now on (unless you change the Pointing source back to the mouse). The eye tracking device must be connected, the engine (software) must be running and it must be calibrated and ready to be used before OptiKey is started each time.
