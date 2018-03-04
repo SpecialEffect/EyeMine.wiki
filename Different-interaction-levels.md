@@ -5,7 +5,7 @@ If you can use eye gaze to select a square button that about 1/4 of the height o
 - mine and explore underground
 - attack monsters and animals
 
-For this level, you should use the **Minecraft Intro** keyboard from within OptiKeyMinecraft. 
+For this level, you should use the **Minecraft Intro** keyboard from within EyeMine. 
 
 Once you're familiar with all of the above features, you can upgrade to use extra keyboards which unlocks riding minecarts and boats, and very basic building without inventory control (you can only use the items in your hotbar). For this, use the **Minecraft Intro++** keyboard.
 
@@ -16,5 +16,5 @@ If you can use eye gaze to select medium-sized buttons, you unlock more building
 If you can use eye gaze to select much smaller buttons, the **Minecraft Advanced** keyboard provides more streamlined inventory control, including searching for items and quick selection. If you can directly control the mouse cursor for mouse clicks this gets even faster; but everything can be done just by selecting keys. You can also access a chat keyboard for playing with friends. (see [Multiplayer](Multiplayer) for more information).
 
 ### Expert interaction
-Most of our users play only in Minecraft Creative Mode, where monsters can't kill you and you have access to any building material you want. If you're feeling ambitious, it is possible to use OptiKeyMinecraft to pit your skills against [Minecraft Survival Mode](Minecraft-Survival-Mode), where you have to mine all your materials, find food and keep yourself safe from monsters. This requires that you can use the smallest buttons shown above, and that you can interact quickly with the game. 
+Most of our users play only in Minecraft Creative Mode, where monsters can't kill you and you have access to any building material you want. If you're feeling ambitious, it is possible to use EyeMine to pit your skills against [Minecraft Survival Mode](Minecraft-Survival-Mode), where you have to mine all your materials, find food and keep yourself safe from monsters. This requires that you can use the smallest buttons shown above, and that you can interact quickly with the game. 
 

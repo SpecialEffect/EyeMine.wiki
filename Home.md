@@ -1,10 +1,10 @@
-Welcome to the OptiKeyMinecraft wiki!
+Welcome to the EyeMine wiki!
 
-OptiKeyMinecraft is a project that allows you to play Minecraft using only eye control. It involves an assistive keyboard (OptiKeyMinecraft) as well as a custom mod that makes makes a few small changes behind the scenes to make Minecraft more accessible.
+EyeMine is a project that allows you to play Minecraft using only eye control. It involves an assistive keyboard (EyeMine) as well as a custom mod that makes makes a few small changes behind the scenes to make Minecraft more accessible.
 
-OptiKeyMinecraft is developed by [SpecialEffect](http://www.specialeffect.org.uk/), a UK based charity which uses video games and technology to enhance the quality of life of people with disabilities. The project is entirely open-source and free to use for anyone with a Minecraft account. 
+EyeMine is developed by [SpecialEffect](http://www.specialeffect.org.uk/), a UK based charity which uses video games and technology to enhance the quality of life of people with disabilities. The project is entirely open-source and free to use for anyone with a Minecraft account. 
 
-OptiKeyMinecraft is unofficial and not approved or endorsed by Minecraft.
+EyeMine is unofficial and not approved or endorsed by Minecraft.
 
 ## System Requirements
 - You need a Windows PC running at least Windows 7.
@@ -14,7 +14,7 @@ OptiKeyMinecraft is unofficial and not approved or endorsed by Minecraft.
 - Finally, you will need a Minecraft account, which can be purchased at the [Minecraft homepage](https://minecraft.net/en-us/) or from your favourite game retailer.
 
 ## Access requirements
-OptiKeyMinecraft is designed to provide access to Minecraft for a wide range of abilities. It is currently targeted at 3 different levels of eye-gaze access, and users can move up through the levels as they progress. 
+EyeMine is designed to provide access to Minecraft for a wide range of abilities. It is currently targeted at 3 different levels of eye-gaze access, and users can move up through the levels as they progress. 
 
 If you can use eye gaze to select a square button that is about 1/4 of the height of your monitor, then you're good to go! 
 You should be able to:

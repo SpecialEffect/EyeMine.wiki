@@ -1,4 +1,4 @@
-You can play OptiKeyMinecraft with a friend, if you:
+You can play EyeMine with a friend, if you:
 (a) are both on the same network (e.g. your home wifi); and
 (b) you both have forge installed, with the same mod
 

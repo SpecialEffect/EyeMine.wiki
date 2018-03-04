@@ -1,14 +1,14 @@
 If you can operate one or more switches, you can combine eye gaze with switch control for easier interaction. There are a few options.
 
 ## Option 1: single switch for mining/building
-This option will give you easy access to the most important functions in Minecraft - mining and building, but you'll still be using "dwell" to select keys on the OptiKeyMinecraft keyboard. 
+This option will give you easy access to the most important functions in Minecraft - mining and building, but you'll still be using "dwell" to select keys on the EyeMine keyboard. 
 
-Configure your switch to perform a left click. This is the default control for mining in Minecraft. You can now use your switch to mine blocks. When you want to use your switch to build (place a block), you can select the "Swap mine & place" key on the OptiKeyMinecraft keyboard. [TODO: add an image of the key] This will change the behaviour of the switch, so that every time you click, you place a block or use an item (depending what item you have in your hand)
+Configure your switch to perform a left click. This is the default control for mining in Minecraft. You can now use your switch to mine blocks. When you want to use your switch to build (place a block), you can select the "Swap mine & place" key on the EyeMine keyboard. [TODO: add an image of the key] This will change the behaviour of the switch, so that every time you click, you place a block or use an item (depending what item you have in your hand)
 
 ## Option 2: single switch for key selection
-This option allows you to use a switch to select keys on the OptiKeyMinecraft keyboard.
+This option allows you to use a switch to select keys on the EyeMine keyboard.
 Configure your switch to use an input that isn't used by Minecraft. **Tab** is a good option. 
-Launch OptiKeyMinecraft, right click on the keyboard and select "Management Console". On the "Pointing & Selecting" tab -> Selection -> "Key selection source", select "Keyboard key" and choose the "Key selection keyboard key" to match what your switch is set up to use (e.g. Tab). You may also want to change "Point selection source" if you want to use your switch for mouse clicks. Save your changes, and OptiKey will restart. Now you can click on keys by looking at them and clicking your switch. 
+Launch EyeMine, right click on the keyboard and select "Management Console". On the "Pointing & Selecting" tab -> Selection -> "Key selection source", select "Keyboard key" and choose the "Key selection keyboard key" to match what your switch is set up to use (e.g. Tab). You may also want to change "Point selection source" if you want to use your switch for mouse clicks. Save your changes, and OptiKey will restart. Now you can click on keys by looking at them and clicking your switch. 
 
 ## Multiple switches
-If you are able to use more than one switch, you can combine the above methods to use or set up more switch control. To see which mouse/key commands to use for Minecraft functionality, launch Minecraft and select Options -> Controls. Be warned that if you change any controls here (for instance to match your switch settings) then the corresponding keys in OptiKeyMinecraft won't work any more. 
+If you are able to use more than one switch, you can combine the above methods to use or set up more switch control. To see which mouse/key commands to use for Minecraft functionality, launch Minecraft and select Options -> Controls. Be warned that if you change any controls here (for instance to match your switch settings) then the corresponding keys in EyeMine won't work any more. 
