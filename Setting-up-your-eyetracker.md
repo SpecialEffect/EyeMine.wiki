@@ -1,14 +1,21 @@
-EyeMine supports a range of eye trackers. Each eye tracker will have it's own installation and setup process. See the full list of [supported eye-trackers](Supported-eye-trackers).
+When you first launch OptiKeyMinecraft, it will be configured to use the mouse as an input (you can select keys by moving the mouse over a key and waiting for the progress to complete). For full functionality, it's important to change this so that OptiKeyMinecraft uses your eye tracker directly instead. 
 
-1. Connect your tracker and start the tracker's application(s) as required (e.g. for TheEyeTribe you would start the client and server applications). 
+Detailed instructions for selected eye trackers:
+* For the Tobii EyeX, Tobii Eye Tracker 4C and Steelseries Sentry Eye Tracker see [Setting up Tobii gaming eye trackers](Setting-up-Tobii-gaming-eye-trackers)
+* For the Tobii PCEyeGo and Tobii PCEye Plus see [Setting up Tobii accessibility eye trackers](Setting-up-Tobii-accessibility-eye-trackers)
+* For the SMI MyGaze eye tracker see [coming soon]
+
+For any other supported eye trackers, the general process for setting up an eye tracker is given below. 
+
+1. Connect your tracker and start the tracker's application(s) as required (e.g. for TheEyeTribe you would start the client and server applications).
 
 2. Complete any initial setup to get the tracker up and running. Usually this involves getting yourself/your tracker/your screen in the correct position and competing a calibration. Some trackers (such as the Tobii EyeX) store user profiles so you do not need to complete a calibration every time.
 
 3. Once it's tracking your eyes reliably start EyeMine.
 
-4. If this is the first time you have used your eye tracker with EyeMine you will need to tell EyeMine which device you want to use. Launch EyeMine, right click on the keyboard, click "Management Console (Settings)" and select the "Pointing & Selecting" tab.
+4. If this is the first time you have used your eye tracker with OptiKey you will need to tell OptiKey which device you want to use. Open OptiKey's Management Console (with OptiKey focussed press ALT + M) and select the "Pointing & Selecting" tab.
 
-5. Change the "Source" (under "Pointing") to your tracking device. 
+5. Change the "Source" (under "Pointing") to your tracking device.
 
 6. Leave the "Key selection source" and "Point selection source" set to "Fixation" for now. 
 
@@ -16,4 +23,4 @@ EyeMine supports a range of eye trackers. Each eye tracker will have it's own in
 
 8. When EyeMine starts up again it will be listening to your eye tracker so try looking around rather than using the mouse cursor to make key selections.
 
-**N.B.** EyeMine will attempt to use your eye tracking device every time you run it from now on (unless you change the Pointing source back to the mouse). The eye tracking device must be connected, the engine (software) must be running and it must be calibrated and ready to be used **before** EyeMine is started each time.
+N.B. EyeMine will attempt to use your eye tracking device every time you run it from now on (unless you change the Pointing source back to the mouse). The eye tracking device must be connected, the engine (software) must be running and it must be calibrated and ready to be used before EyeMine is started each time.
