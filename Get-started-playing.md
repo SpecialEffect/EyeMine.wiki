@@ -19,3 +19,4 @@ If you have already installed everything according to the (Installation)[Install
 - Once you are happy with looking around, select "Walk" in the OptiKeyMinecraft keyboard. You will start walking forwards. As you move your eyes around the Minecraft scene, you can change your direction. When you're finished, select "Walk" again to stop. 
 - Now try mining with "Mine", attacking an animal with "Attack", or flying with "Fly". 
 
+## Exiting the app
