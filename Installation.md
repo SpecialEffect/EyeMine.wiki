@@ -30,7 +30,7 @@ This will install the EyeGaze mod, set some defaults for Minecraft and install s
 - Once the installation has completed, launch Minecraft from your Desktop. 
 - Log in to the Minecraft Launcher with your account details
 - **Important!** Do not click the big green "Play" button yet! Click the small arrow on the right of the Play button and select "forge". Now click "Play" and the modded version of Minecraft will be launched. 
-- When Minecraft has loaded, click on "Mods" and scroll down the list. If you can see several mods with "SpecialEffect" in the name, your installation has been successful!
+- When Minecraft has loaded, click on "Mods" and scroll down the list. If you can "EyeGaze" in the list, your installation has been successful!
 
 # EyeMine
 Finally, you need to install EyeMine itself, which gives you eye-controlled keyboards you can use to play the modded version of Minecraft.
