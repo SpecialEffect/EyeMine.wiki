@@ -3,10 +3,12 @@
 **[DOWNLOAD ⇩](https://github.com/kmcnaught/OptiKeyMinecraft/releases/download/release%2F1.0.7/EyeMine-v1.0.7.zip)**
 
 **User guides:**
-* [System requirements]()
-* [Supported eye trackers]()
 * [Installation]()
 * [Getting started]()
+
+**Technical info:**
+* [System requirements]()
+* [Supported eye trackers]()
 
 **Troubleshooting:**
 * [Minecraft slow or glitchy]()
