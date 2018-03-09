@@ -1,6 +1,6 @@
 There are a few different elements that need to be installed before you can get up and running with eye-controlled Minecraft. Install the following programs in the order described.
 
-Note that you require an internet connection for some parts of this installation process.
+Note that you require an internet connection for several parts of this installation process.
 
 # Minecraft
 Install Minecraft:Java Edition from the [Minecraft download page](https://minecraft.net/en-us/download/). You will also need to buy an account, if you don't already have one. This can be purchased at the [Minecraft homepage](https://minecraft.net/en-us/) or from your favourite game retailer.
@@ -14,7 +14,7 @@ Install Minecraft:Java Edition from the [Minecraft download page](https://minecr
 Before continuing these instructions, you need to download the latest installer .zip from the DOWNLOAD link at the right hand side of this page. Unzip the downloaded file by right clicking on it and selecting "Extract all". You will need the files in the resulting folder for the next steps.
 
 # Minecraft Forge
-EyeMine uses a custom mod to make changes to Minecraft. For this to work, you need to install Minecraft Forge, v1.11.2. 
+EyeMine uses a custom mod to make changes to Minecraft. For this to work, you need to install Minecraft Forge, v1.11.2, which we include in the installer zip file.
 
 ## Installation notes
 - Open the OptiKeyMinecraft folder you just downloaded/unzipped 
