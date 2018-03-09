@@ -40,5 +40,6 @@ Finally, you need to install EyeMine itself, which gives you eye-controlled keyb
 - Run the installer, EyeMineInstaller.msi_
 - Follow the instructions at [Setting up your eyetracker](Setting-up-your-eyetracker) to configure EyeMine for your eye tracker.
 
-
+# Get playing!
+Now that everything is installed, head over to [Get started playing](Get-started-playing) to guide you through your first time playing.
 
