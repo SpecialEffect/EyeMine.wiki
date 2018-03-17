@@ -1,4 +1,4 @@
-When you first launch OptiKeyMinecraft, it will be configured to use the mouse as an input (you can select keys by moving the mouse over a key and waiting for the progress to complete). For full functionality, it's important to change this so that OptiKeyMinecraft uses your eye tracker directly instead. 
+When you first launch EyeMine, it will be configured to use the mouse as an input (you can select keys by moving the mouse over a key and waiting for the progress to complete). For full functionality, it's important to change this so that OptiKeyMinecraft uses your eye tracker directly instead. 
 
 Detailed instructions for selected eye trackers:
 * For the Tobii EyeX, Tobii Eye Tracker 4C and Steelseries Sentry Eye Tracker see [Setting up Tobii gaming eye trackers](Setting-up-Tobii-gaming-eye-trackers)
