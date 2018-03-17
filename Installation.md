@@ -11,13 +11,15 @@ Install Minecraft:Java Edition from the [Minecraft download page](https://minecr
 - Wait until all parts have finished running, and you are presented with a login screen to the Minecraft Launcher. 
 - Close the Minecraft Launcher before continuing
 
-Before continuing these instructions, you need to download the latest installer .zip from the DOWNLOAD link at the right hand side of this page. Unzip the downloaded file by right clicking on it and selecting "Extract all". You will need the files in the resulting folder for the next steps.
+<aside class="notice">
+Before continuing these instructions, you need to download the latest installer *EyeMine-v1.0.10.zip* from the DOWNLOAD link at the right hand side of this page. Unzip the downloaded file by right clicking on it and selecting "Extract all". You will need the files in the resulting EyeMine-v1.0.10 folder for the next steps.
+</aside>
 
 # Minecraft Forge
-EyeMine uses a custom mod to make changes to Minecraft. For this to work, you need to install Minecraft Forge, v1.11.2, which we include in the installer zip file.
+EyeMine uses a custom mod to make changes to Minecraft. For this to work, you need to install Minecraft Forge, v1.11.2, which we include in the EyeMine-v1.0.10 folder.
 
 ## Installation notes
-- Open the OptiKeyMinecraft folder you just downloaded/unzipped 
+- Open the unzipped EyeMine-v1.0.10 folder 
 - Run the installer _forge-1.11.2-13.20.0.2228-installer-win.exe_
 - Select "Install client" when prompted
 
@@ -25,7 +27,7 @@ EyeMine uses a custom mod to make changes to Minecraft. For this to work, you ne
 This will install the EyeGaze mod, set some defaults for Minecraft and install some sample worlds for you to get playing with. If you are already an advanced minecraft user, see [Advanced Minecraft Installation](Advanced-Minecraft-Installation) for a more custom installation. 
 
 ## Installation notes
-- Open the EyeMine folder you just downloaded/unzipped 
+- Open the unzipped EyeMine-v1.0.10 folder 
 - Run _install_specialeffect_mods.bat_
 - Once the installation has completed, launch Minecraft from your Desktop. 
 - Log in to the Minecraft Launcher with your account details
@@ -36,7 +38,7 @@ This will install the EyeGaze mod, set some defaults for Minecraft and install s
 Finally, you need to install EyeMine itself, which gives you eye-controlled keyboards you can use to play the modded version of Minecraft.
 
 ## Installation notes
-- Open the EyeMine folder you just downloaded/unzipped 
+- Open the unzipped EyeMine-v1.0.10 folder 
 - Run the installer, EyeMineInstaller.msi_
 - Follow the instructions at [Setting up your eyetracker](Setting-up-your-eyetracker) to configure EyeMine for your eye tracker.
 
