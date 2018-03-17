@@ -24,7 +24,8 @@ EyeMine uses a custom mod to make changes to Minecraft. For this to work, you ne
 ## Installation notes
 - Open the unzipped EyeMine-v1.0.10 folder 
 - Run the installer _forge-1.11.2-13.20.0.2228-installer-win.exe_
-- Select "Install client" when prompted
+- Select "Install client" and "OK"
+- If the installer prompts you to install the Java Runtime, follow the link and install before running the forge installer again.
 
 # Eye Gaze mods and custom setup
 This will install the EyeGaze mod, set some defaults for Minecraft and install some sample worlds for you to get playing with. If you are already an advanced minecraft user, see [Advanced Minecraft Installation](Advanced-Minecraft-Installation) for a more custom installation. 
