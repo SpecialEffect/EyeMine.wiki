@@ -13,7 +13,7 @@ For any other supported eye trackers, the general process for setting up an eye 
 
 3. Once it's tracking your eyes reliably start EyeMine.
 
-4. If this is the first time you have used your eye tracker with OptiKey you will need to tell OptiKey which device you want to use. Open OptiKey's Management Console (with OptiKey focussed press ALT + M) and select the "Pointing & Selecting" tab.
+4. If this is the first time you have used your eye tracker with EyeMine you will need to tell EyeMine which device you want to use. Open EyeMine Settings (by right clicking on EyeMine and clicking "Settings") and select the "Pointing & Selecting" tab.
 
 5. Change the "Source" (under "Pointing") to your tracking device.
 

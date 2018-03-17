@@ -1,4 +1,4 @@
-When you launch OptiKeyMinecraft you will see several options to suit your eye gaze abilities. If you are not already an expert eyegaze user it is recommended that you start with the simpler keyboards and work your way up to the more advanced keyboards.
+When you launch EyeMine you will see several options to suit your eye gaze abilities. If you are not already an expert eyegaze user it is recommended that you start with the simpler keyboards and work your way up to the more advanced keyboards.
 
 ### Basic interaction
 If you can use eye gaze to select a square button that about 1/4 of the height of your monitor, then you're good to go! You should be able to:
@@ -8,7 +8,7 @@ If you can use eye gaze to select a square button that about 1/4 of the height o
 
 For this level, you should start by using the **Minecraft Intro** keyboard from within EyeMine. This has two pages, with 5 keys each. 
 
-If you're comfortable using the **Minecraft Intro** keyboard, but you're not able to use the smaller keys from the **Minecraft Intermediate** keyboard, then you can find extra functionality in the **Minecraft Intro++** keyboard which unlocks riding minecarts and boats, and very basic building without inventory control (you can only use the items in your hotbar). This includes additional pages of extra keys, which may be difficult to navigate if you're not already comfortable playing OptiKeyMinecraft. 
+If you're comfortable using the **Minecraft Intro** keyboard, but you're not able to use the smaller keys from the **Minecraft Intermediate** keyboard, then you can find extra functionality in the **Minecraft Intro++** keyboard which unlocks riding minecarts and boats, and very basic building without inventory control (you can only use the items in your hotbar). This includes additional pages of extra keys, which may be difficult to navigate if you're not already comfortable playing EyeMine. 
 
 ### Intermediate interaction
 If you can use eye gaze to select medium-sized buttons, you unlock more building functionality and inventory control (selecting items to build with) using the **Minecraft Intermediate** keyboard.
