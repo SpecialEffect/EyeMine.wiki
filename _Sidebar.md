@@ -3,12 +3,12 @@
 **[DOWNLOAD ⇩](https://github.com/SpecialEffect/EyeMine/releases/download/release%2Fv1.0.10/EyeMine-v1.0.10.zip)**
 
 **User guides:**
-* [Installation]()
-* [Getting started]()
+* [Installation](Installation)
+* [Get started playing](Get-started-playing)
 
 **Technical info:**
 * [System requirements]()
-* [Supported eye trackers]()
+* [Supported eye trackers](Supported-eye-trackers)
 
 **Troubleshooting:**
 * [Minecraft slow or glitchy]()
