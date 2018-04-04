@@ -6,5 +6,5 @@ Minecraft is quite graphics-intensive, so if you have an older PC it might strug
 * Follow the instructions here to speed things up further: [Wikihow: Make Minecraft Run Faster](https://www.wikihow.com/Make-Minecraft-Run-Faster)
 
 ### If Minecraft is fast, and you want better graphics
-* Turn everything up in the graphics menus. Follow the instructions here in reverse: [Wikihow: Make Minecraft Run Faster](https://www.wikihow.com/Make-Minecraft-Run-Faster)
+* Turn everything up in the graphics menus. Do the opposite of the instructions here: [Wikihow: Make Minecraft Run Faster](https://www.wikihow.com/Make-Minecraft-Run-Faster)
 
