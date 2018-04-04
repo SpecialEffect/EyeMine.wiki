@@ -12,7 +12,7 @@
 * [System requirements](System-requirements)
 * [Supported eye trackers](Supported-eye-trackers)
 
-**[Troubleshooting FAQs](Troubleshooting FAQs):**
+**[Troubleshooting FAQs](Troubleshooting-FAQs):**
 
 **Advanced Minecraft setup:**
 * [Game settings](Game-settings)
