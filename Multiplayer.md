@@ -1,3 +1,24 @@
+## Collaborative playing
+New players may wish to play with a friend, who can use a keyboard/mouse to share controls. How you split the controls is up to you, but here are some suggestions to get you started. You may wish to consult the Minecraft eyegaze controls in Minecraft -> Options -> Controls to find what keys are used for different actions. 
+
+### Simplest starting point
+* Let the eyegaze user turn on "Look with Gaze" and control the Minecraft view with their eyes. 
+* Let the keyboard user turn actions on/off like walking, flying, mining, using the following keys:
+  * h - start/stop walking
+  * g - start/stop flying
+  * m - start/stop mining
+  * n - mine single block
+  * F12 - turn night vision on/off
+
+### Building
+Building can be tricky for a new user. To begin with, you may want the eye-gaze user to control gaze, walking, flying and so on, but not the placing of the blocks. In this case the keyboard/mouse-user would do the following:
+  * Select new items from the inventory by pressing "e" to open the inventory, and selecting items and placing in the hotbar at the bottom
+  * Select item from hotbar using mouse scroll wheel
+  * Place block using right click
+  * Mine single block with left click
+
+## Multiplayer over a network
+
 You can play EyeMine with a friend, if you:
 (a) are both on the same network (e.g. your home wifi); and
 (b) you both have forge installed, with the same mod
@@ -5,3 +26,6 @@ You can play EyeMine with a friend, if you:
 You do not both need to be using eye gaze to control Minecraft. If one of you is using a keyboard and mouse, you can play on any Windows or Mac PC. The eyegaze user(s) must use a Windows PC. 
 
 (detailed instructions to follow)
+
+## Minecraft Realms
+Unfortunately EyeMine is not compatible with Minecraft Realms, since it 
