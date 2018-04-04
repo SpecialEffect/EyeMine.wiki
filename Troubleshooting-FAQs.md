@@ -6,6 +6,13 @@ Due to the fact that EyeMine is a new application Windows will warn people insta
 
 It isn't. Some overly zealous virus scanners mistake the keyboard simulation logic in OptiKey for a keylogger, but there is no nasty stuff in the code (which is all available anyway as the project is 100% open-source).
 
+### I want a faster/slower dwell time
+The dwell settings can be configured in the EyeMine settings menu. Right click on EyeMine to launch the Settings, select Pointing & Selecting -> Selection -> change Key fixation time to complete (ms). You can also configure it to use a switch instead of dwell, as detailed in [Using switches](Using-switches)
+
+### I'm moving too fast
+If you are spinning round too fast (or too slowly) in Minecraft while using "Look with Gaze", you can decrease/increase sensitivity with the left/right arrow keys on a physical keyboard. 
+If you are walking too fast (or too slowly) you can decreas/increase the walking speed with down/up arrow keys on a physical keyboard.
+
 ### Minecraft is slow or glitchy
 See [Graphics settings](Graphics-settings) for some tips.
 
