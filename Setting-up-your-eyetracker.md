@@ -1,5 +1,6 @@
 When you first launch EyeMine, it will be configured to use the mouse as an input (you can select keys by moving the mouse over a key and waiting for the progress to complete). For full functionality, it's important to change this so that EyeMine uses your eye tracker directly instead. 
 
+## Eyetracker-specific instructions
 For the Tobii EyeX, Tobii Eye Tracker 4C and Steelseries Sentry Eye Tracker see [Setting up Tobii gaming eye trackers](Setting-up-Tobii-gaming-eye-trackers)
 
 For the Tobii PCEyeGo and Tobii PCEye Plus see [Setting up Tobii accessibility eye trackers](Setting-up-Tobii-accessibility-eye-trackers)
