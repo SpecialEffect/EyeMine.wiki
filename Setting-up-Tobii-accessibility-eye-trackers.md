@@ -3,6 +3,8 @@ Tobii accessibility eye trackers such as the Tobii REX, Tobii PCEye Go, Tobii X2
 ## Install the EyeX engine
 Download and install the latest EyeX engine from the Tobii website: [Tobii downloads](https://tobiigaming.com/getstarted/). You will need to turn on the EyeX engine whenever you use EyeMine.
 
+Use the EyeX engine to calibrate the eye tracker for the user.
+
 ## Turn off Windows control
 We are using the EyeX engine to talk directly to EyeMine. It's important that Tobii Windows Control is **not** also controlling your mouse, otherwise this will interfere with EyeMine. When you want to play EyeMine, turn the EyeX engine on and Windows control off. 
 
