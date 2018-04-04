@@ -10,7 +10,7 @@ If you have already installed everything according to the [[Installation|Install
 3. Make sure the big green PLAY button lists "forge" - if not, select using the small arrow next to the PLAY button
 4. Click PLAY to launch minecraft
 5. Once Minecraft has finished loaded, click the Maximise button on the top right of the window. 
-6. Click "Singleplayer". Select the world you want to play and click "Play selected world". We recommend the first time you play in the included "Creative" world. 
+6. Click "Single player". Select the world you want to play and click "Play selected world". We recommend the first time you play in the included "Creative" world. 
 
 ## First time introduction
 - The first thing you should try is looking around the Minecraft world. In the EyeMine keyboard, select "Look with Gaze", then look at the Minecraft window. Your viewpoint should follow your gaze. 
