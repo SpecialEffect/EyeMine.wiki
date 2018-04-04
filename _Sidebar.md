@@ -15,12 +15,16 @@
 * [Having trouble looking up]()
 * [Spinning around]()
 
-**Advanced setup:**
-* [Using switches](Using-switches)
+**Advanced eyetracker setup:**
 * [Setting up Tobii gaming eye trackers](Tobii-gaming-setup)
 * [Setting up Tobii accessibility eye trackers](Tobii-accessibility-setup)
 * [Setting up MyGaze eye trackers](MyGaze-setup)
 * [Setting up unsupported eyetrackers](Unsupported-setup)
+* [Using switches](Using-switches)
+
+**Advanced Minecraft setup:**
+* [Game settings](Game-settings)
+* [Graphics settings](Graphics-settings)
 * [Multiplayer](Multiplayer)
 * [Survival mode](Survival)
 
