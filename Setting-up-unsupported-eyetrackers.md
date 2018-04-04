@@ -1,5 +1,8 @@
 If your eye tracker can control the mouse (move the cursor to where you are looking), it should be compatible with EyeMine in mouse emulation mode. 
 
+## Set up your eye tracker
+This step will depend on your eye tracker. Follow the instructions that came with your eyetracker, or the general guidance at [[Setting up your eyetracker|Setting-up-your-eyetracker].
+
 ## Setting up mouse emulation
 This step will depend on your eye tracker. You need to use the software provided with your eye tracker to set it up to control the mouse. For playing EyeMine, it should not be set up to do any mouse actions (such as a left click) on dwell. If you have it set up correctly, you should see the mouse moving to follow your eye gaze, and not clicking anywhere. Note that once you've started playing EyeMine, the mouse cursor will not be visible any more, but if you've set it up correctly your eye tracker will still be moving the (invisible) mouse.
 
