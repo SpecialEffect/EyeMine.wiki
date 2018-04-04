@@ -7,7 +7,7 @@
 * [Get started playing](Get-started-playing)
 
 **Technical info:**
-* [System requirements]()
+* [System requirements](System-requirements)
 * [Supported eye trackers](Supported-eye-trackers)
 
 **Troubleshooting:**
@@ -16,16 +16,14 @@
 * [Spinning around]()
 
 **Advanced setup:**
-* [Using switches]()
-* [Setting up Tobii gaming eye trackers]()
-* [Setting up Tobii accessibility eye trackers]()
-* [Setting up MyGaze eye trackers]()
-* [Setting up unsupported eyetrackers]()
-* [Multiplayer]()
-* [Survival mode]()
+* [Using switches](Using-switches)
+* [Setting up Tobii gaming eye trackers](Tobii-gaming-setup)
+* [Setting up Tobii accessibility eye trackers](Tobii-accessibility-setup)
+* [Setting up MyGaze eye trackers](MyGaze-setup)
+* [Setting up unsupported eyetrackers](Unsupported-setup)
+* [Multiplayer](Multiplayer)
+* [Survival mode](Survival)
 
-**[System requirements]()**
+**[License](License)**
 
-**[License]()**
-
-**[Contribute]()**
+**[Contribute](Contribute)**
