@@ -2,6 +2,7 @@ If you have already installed everything according to the [[Installation|Install
 
 ## Launch EyeMine
 1. Open EyeMine by double-clicking the icon on your desktop. 
+2. Select the "Minecraft Intro" keyboard.
 
 ## Launch Minecraft
 1. Open the Minecraft launcher by double-clicking the Minecraft icon on your desktop.
@@ -9,7 +10,7 @@ If you have already installed everything according to the [[Installation|Install
 3. Make sure the big green PLAY button lists "forge" - if not, select using the small arrow next to the PLAY button
 4. Click PLAY to launch minecraft
 5. Once Minecraft has finished loaded, click the Maximise button on the top right of the window. 
-6. Click "Singleplayer". Select the world you want to play and click "Play selected world". 
+6. Click "Singleplayer". Select the world you want to play and click "Play selected world". We recommend the first time you play in the included "Creative" world. 
 
 ## First time introduction
 - The first thing you should try is looking around the Minecraft world. In the EyeMine keyboard, select "Look with Gaze", then look at the Minecraft window. Your viewpoint should follow your gaze. 
@@ -24,3 +25,8 @@ If you have already installed everything according to the [[Installation|Install
 - When you've finished playing with EyeMine, turn off 'Look with Gaze' and press the Escape key on a physical keyboard to pause Minecraft
 - Close the Minecraft window
 - Close EyeMine by right-clicking on the EyeMine keyboard and selecting "Quit".
+
+## Levelling up
+- Once you're comfortable with the basic workings of EyeMine, you should try playing in the "EyeGaze Quests" world. This is set up with some suggestions of activities to try, aimed at EyeGaze users. 
+- If you are having no trouble with selecting the large EyeMine buttons on the Intro keyboard, try out the "Minecraft Intermediate" keyboard for more actions.
+- If you want to continue using large buttons, get super comfortable with how it works and then move onto the "Intro++" keyboard which has extra pages which allow you to build.
