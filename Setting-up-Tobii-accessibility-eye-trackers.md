@@ -1,4 +1,4 @@
-Tobii accessibility eye trackers such as the Tobii REX, Tobii PCEye Go, Tobii X2-30, Tobii X2-60 are supported by EyeMine using the EyeX engine. The PCEyeGo requires a minimum firmware version, see the bottom of this page for more information. 
+Many of the more recent Tobii accessibility eye trackers such as the Tobii REX, Tobii PCEye Go, Tobii X2-30, Tobii X2-60 are supported by EyeMine using the EyeX engine. The PCEyeGo requires a minimum firmware version, see the bottom of this page for more information. 
 
 ## Install the EyeX engine
 Download and install the latest EyeX engine from the Tobii website: [Tobii downloads](https://tobiigaming.com/getstarted/). You will need to turn on the EyeX engine whenever you use EyeMine.
