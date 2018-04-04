@@ -21,15 +21,24 @@ Building can be tricky for a new user. To begin with, you may want the eye-gaze 
 
 You can play EyeMine with a friend, if you are both on the same network (e.g. your home wifi).
 
-You do not both need to be using eye gaze to control Minecraft. If one of you is using a keyboard and mouse, you can play on any Windows or Mac PC. The eyegaze user(s) must use a Windows PC. 
+You do not both need to be using eye gaze to control Minecraft. If one of you is using a keyboard and mouse, you can play on any Windows or Mac PC. The eyegaze user(s) must use a Windows PC. You will each need your own Minecraft account to play in the same world together.
 
 Minecraft networking can be a bit tricky depending on your system/network/firewall. It should be as simple as the following:
-*
-*
-*
 
-If this does not work, consult the instructions here:
-[How to troubleshoot minecraft LAN game problems](https://www.howtogeek.com/242375/how-to-troubleshoot-minecraft-lan-game-problems/)
+On one of the computers:
+
+1. Open the world you want to play (Single Player -> Select World -> Play Selected World)
+2. Once the world has loaded, press Escape to access the game menu.
+3. Click "Open to LAN"
+4. Change to Game Mode: Creative and Allow Cheats: On and click "Start LAN world"
+
+On the other computer:
+
+1. Launch Minecraft, and select Multiplayer
+2. After a moment, you should see an entry "LAN world". Select this and click "Join Server"
+  * If nothing appears in the list, you will need to debug your network. Check out some suggestions here:
+  * [How to troubleshoot Minecraft LAN game problems](https://www.howtogeek.com/242375/how-to-troubleshoot-minecraft-lan-game-problems/)
+3. You should now both appear in the same world
 
 ## Minecraft Realms
 Unfortunately EyeMine is not currently compatible with Minecraft Realms.
