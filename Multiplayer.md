@@ -1,5 +1,5 @@
 ## Collaborative playing
-New players may wish to play with a friend, who can use a keyboard/mouse to share controls. How you split the controls is up to you, but here are some suggestions to get you started. You may wish to consult the Minecraft eyegaze controls in Minecraft -> Options -> Controls to find what keys are used for different actions. 
+New players may wish to play jointly with a friend, who can use a keyboard/mouse to share controls. How you split the controls is up to you, but here are some suggestions to get you started. You may wish to consult the Minecraft eyegaze controls in Minecraft -> Options -> Controls to find what keys are used for different actions. 
 
 ### Simplest starting point
 * Let the eyegaze user turn on "Look with Gaze" and control the Minecraft view with their eyes. 
