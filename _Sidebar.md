@@ -8,6 +8,7 @@
 * [Installation](Installation)
 * [Get started playing](Get-started-playing)
 * [Setting up your eye tracker](Setting-up-your-eyetracker)
+* [Different interaction levels](Different interaction levels)
 * [Using switches](Using-switches)
 * [Troubleshooting FAQs](Troubleshooting-FAQs)
 
