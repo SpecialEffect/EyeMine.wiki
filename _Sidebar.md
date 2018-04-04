@@ -7,12 +7,12 @@
 * [Get started playing](Get-started-playing)
 * [Setting up your eye tracker](Setting-up-your-eyetracker)
 * [Using switches](Using-switches)
+* [Troubleshooting FAQs](Troubleshooting-FAQs)
 
 **Technical info:**
 * [System requirements](System-requirements)
 * [Supported eye trackers](Supported-eye-trackers)
 
-**[Troubleshooting FAQs](Troubleshooting-FAQs):**
 
 **Advanced Minecraft setup:**
 * [Game settings](Game-settings)
