@@ -20,7 +20,7 @@ If this is occurring often, you may want to turn down your [Graphics settings](G
 Make sure you're moving your eyes, not your head! Look at the Minecraft screen between the centre crosshair and the top of the Minecraft window and let it drag your view up again.  
 
 ### I keep spinning round when I look at the OptiKey keyboard
-This probably means you are playing the wrong version of Minecraft. You need to select the Forge version with the EyeGaze mod installed. To test, hit Escape -> Mod Options and see if the EyeGaze mod is in the list. If it's not, close Minecraft and start again, making sure you select "forge" before hitting the big green PLAY button.
+This probably means you are playing the wrong version of Minecraft. You need to select the Forge version with the EyeGaze mod installed. To test, hit Escape -> Mod Options and see if the EyeGaze mod is in the list. If it's not, close Minecraft and start again, making sure you select "forge" in the Minecraft Launcher before hitting the big green PLAY button.
 
 ### Why does night time never come?
 When you create a new world with the EyeMine mod installed, it automatically changes some world settings to make eye gaze playing simpler. If you are more experienced, you may wish to change them back. See [Game settings](Game-settings). 
