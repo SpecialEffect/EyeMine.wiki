@@ -19,13 +19,17 @@ Building can be tricky for a new user. To begin with, you may want the eye-gaze 
 
 ## Multiplayer over a network
 
-You can play EyeMine with a friend, if you:
-(a) are both on the same network (e.g. your home wifi); and
-(b) you both have forge installed, with the same mod
+You can play EyeMine with a friend, if you are both on the same network (e.g. your home wifi).
 
 You do not both need to be using eye gaze to control Minecraft. If one of you is using a keyboard and mouse, you can play on any Windows or Mac PC. The eyegaze user(s) must use a Windows PC. 
 
-(detailed instructions to follow)
+Minecraft networking can be a bit tricky depending on your system/network/firewall. It should be as simple as the following:
+*
+*
+*
+
+If this does not work, consult the instructions here:
+[How to troubleshoot minecraft LAN game problems](https://www.howtogeek.com/242375/how-to-troubleshoot-minecraft-lan-game-problems/)
 
 ## Minecraft Realms
-Unfortunately EyeMine is not compatible with Minecraft Realms, since it 
+Unfortunately EyeMine is not currently compatible with Minecraft Realms.
