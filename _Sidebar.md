@@ -1,4 +1,4 @@
-**[HOME](https://github.com/OptiKey/OptiKey/wiki)**
+**[HOME](https://github.com/SpecialEffect/EyeMine/wiki)**
 
 **[DOWNLOAD ⇩](https://github.com/SpecialEffect/EyeMine/releases/download/release%2Fv1.0.10/EyeMine-v1.0.10.zip)**
 
