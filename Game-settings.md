@@ -1,4 +1,4 @@
-When you create a new world with the EyeMine mod installed, it automatically changes some world settings to make eye gaze playing simpler. If you are more experienced, you may wish to change them back. If you already have an existing world you want to play in, you may wish to use these settings. 
+When you create a new world with the EyeMine mod installed, it automatically changes some world settings to make eye gaze playing simpler. If you are more experienced, you may wish to change them back. If you already have an existing world you want to play in, you may wish to copy some of these settings. 
 
 These instructions involve Minecraft commands. If you first press "/" to start a command (when you are inside a Minecraft world), you can then copy-paste the rest of the command, or start typing and use Tab to auto-complete.
 
