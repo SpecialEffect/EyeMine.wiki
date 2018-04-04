@@ -16,7 +16,7 @@
 * [Spinning around]()
 
 **Advanced setup:**
-* [Setting up your trackers](Setting-up-your-eyetracker)
+* [Setting up your eye tracker](Setting-up-your-eyetracker)
 * [Using switches](Using-switches)
 
 **Advanced Minecraft setup:**
