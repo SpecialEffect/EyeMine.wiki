@@ -6,11 +6,13 @@ For the Tobii PCEyeGo and Tobii PCEye Plus see [Setting up Tobii accessibility e
 
 For the SMI MyGaze eye tracker see [Setting up MyGaze eye trackers](Setting-up-MyGaze-eye-trackers)
 
-For any other fully-supported eye tracker, see below for a general setup process
-
 For other eye trackers that use mouse emulation (e.g. MyGaze, EyeTech TM5 Mini or any other unsupported eyetracker) see [Setting up eyetrackers with mouse emulation](Setting-up-eyetrackers-with-mouse-emulation)
 
 For any other supported eye trackers, the general process for setting up an eye tracker is given below. 
+
+For any other fully-supported eye tracker, see below for a general setup process
+
+## General process for setting up a new eye tracker
 
 1. Connect your tracker and start the tracker's application(s) as required (e.g. for TheEyeTribe you would start the client and server applications).
 
