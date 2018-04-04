@@ -15,7 +15,7 @@ EyeMine works directly with several different eye trackers, and can be made comp
 * [EyeTech TM5 mini eye tracker](http://www.eyetechds.com/tm5-mini-assistive-tech.html) - using mouse emulation
 
 ## Built-in eye trackers in gaming laptops
-EyeMine should work with any laptop that contains an EyeX-based eye tracker, such as the Acer vNitro, Alienware 17, MSI GT72, Predator XB271HUT, XB271HUT Tobii, Predator 21X or Predator Z271T. This has not been tested. 
+EyeMine should work with any laptop that contains an EyeX-based eye tracker, such as the Acer vNitro, Alienware 17, MSI GT72, Predator XB271HUT, XB271HUT Tobii, Predator 21X or Predator Z271T.** This has not been tested. **
 
 ## Other eye trackers
 If your eye tracker can control the mouse (move the cursor to where you are looking), it should be compatible with EyeMine in mouse emulation mode³.
