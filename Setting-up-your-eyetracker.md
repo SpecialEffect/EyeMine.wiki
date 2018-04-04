@@ -3,7 +3,7 @@ When you first launch EyeMine, it will be configured to use the mouse as an inpu
 ## Eyetracker-specific instructions
 For the Tobii EyeX, Tobii Eye Tracker 4C and Steelseries Sentry Eye Tracker see [Setting up Tobii gaming eye trackers](Setting-up-Tobii-gaming-eye-trackers)
 
-For the Tobii PCEyeGo and Tobii PCEye Plus see [Setting up Tobii accessibility eye trackers](Setting-up-Tobii-accessibility-eye-trackers)
+For the Tobii PCEyeGo PCEye Mini and PCEye Plus see [Setting up Tobii accessibility eye trackers](Setting-up-Tobii-accessibility-eye-trackers)
 
 For the SMI MyGaze eye tracker see [Setting up MyGaze eye trackers](Setting-up-MyGaze-eye-trackers)
 
