@@ -1,1 +1,26 @@
-coming soon!
+### When I try to install or run EyeMine I see a Smart Screen warning saying that EyeMine is an unrecognised and potentially dangerous application.
+
+Due to the fact that EyeMine is a new application Windows will warn people installing it that it may not be trustworthy. Don't worry - it doesn't mean that the installer you are using has been compromised. Click "MORE INFO" and then "RUN ANYWAY" and the installation/run will continue normally. 
+
+### When I try to download, install or run EyeMine my virus scanner complains that OptiKey may be a virus
+
+It isn't. Some overly zealous virus scanners mistake the keyboard simulation logic in OptiKey for a keylogger, but there is no nasty stuff in the code (which is all available anyway as the project is 100% open-source).
+
+### Minecraft is slow or glitchy
+See [Graphics settings](Graphics-settings) for some tips.
+
+### When I place a block, it disappears/When I mine a block, it reappears.  
+- If you just created a new world, Minecraft may be busy creating/loading everything. Wait a couple of minutes while Minecraft loads and try again.
+- If you just opened an existing world, wait a while while it loads.
+- If you are playing over a network, your connection may be too slow. Wait a few minutes to allow it to catch up, or check your connection speed.
+
+If this is occurring often, you may want to turn down your [Graphics settings](Graphics-settings) (even if the graphics look okay)
+
+### Once I’m looking at the floor I can’t look up again
+Make sure you're moving your eyes, not your head! Look at the Minecraft screen between the centre crosshair and the top of the Minecraft window and let it drag your view up again.  
+
+### I keep spinning round when I look at the OptiKey keyboard
+This probably means you are playing the wrong version of Minecraft. You need to select the Forge version with the EyeGaze mod installed. To test, hit Escape -> Mod Options and see if the EyeGaze mod is in the list. If it's not, close Minecraft and start again, making sure you select "forge" before hitting the big green PLAY button.
+
+### Why does night time never come?
+When you create a new world with the EyeMine mod installed, it automatically changes some world settings to make eye gaze playing simpler. If you are more experienced, you may wish to change them back. See [Game settings](Game-settings). 
