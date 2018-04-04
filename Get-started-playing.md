@@ -1,7 +1,7 @@
-If you have already installed everything according to the (Installation)[Installation] guide, and your eye tracker is working with EyeMine then you are ready to play Minecraft.
+If you have already installed everything according to the [[Installation|Installation]] guide, and your eye tracker is working with EyeMine then you are ready to play Minecraft.
 
 ## Launch EyeMine
-1. Open EyeMineby double-clicking the icon on your desktop. 
+1. Open EyeMine by double-clicking the icon on your desktop. 
 
 ## Launch Minecraft
 1. Open the Minecraft launcher by double-clicking the Minecraft icon on your desktop.
@@ -17,6 +17,10 @@ If you have already installed everything according to the (Installation)[Install
 - If your viewpoint is changing incorrectly, please check your eye tracker's calibration and re-calibrate if necessary.
 - **Note:** Minecraft will only respond to gaze if you are looking somewhere within the Minecraft window. If you get stuck looking at the ground, look towards the top of the Minecraft window to drag your gaze upwards, or vice versa. If you look above or below the Minecraft window, nothing will happen. 
 - Once you are happy with looking around, select "Walk" in the EyeMine keyboard. You will start walking forwards. As you move your eyes around the Minecraft scene, you can change your direction. When you're finished, select "Walk" again to stop. 
+- If you want to speed up or slow down your walking speed, use the (up/down) arrow keys on a physical keyboard to change the speed. Minecraft will remember this preference. At first walking may feel fast, but note that you stop walking as soon as you look down at the EyeMine keyboard, and will naturally slow down as you turn corners. 
 - Now try mining with "Mine", attacking an animal with "Attack", or flying with "Fly". 
 
 ## Exiting the app
+- When you've finished playing with EyeMine, turn off 'Look with Gaze' and press the Escape key on a physical keyboard to pause Minecraft
+- Close the Minecraft window
+- Close EyeMine by right-clicking on the EyeMine keyboard and selecting "Quit".
