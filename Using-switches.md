@@ -10,7 +10,7 @@ Configure your switch to perform a left click. This is the default control for m
 ## Option 2: single switch for key selection
 This option allows you to use a switch to select keys on the EyeMine keyboard.
 Configure your switch to use an input that isn't used by Minecraft. **Tab** is a good option. 
-Launch EyeMine, right click on the keyboard and select "Settings". On the "Pointing & Selecting" tab -> Selection -> "Key selection source", select "Keyboard key" and choose the "Key selection keyboard key" to match what your switch is set up to use (e.g. Tab). You may also want to change "Point selection source" if you want to use your switch for mouse clicks. Save your changes, and OptiKey will restart. Now you can click on keys by looking at them and clicking your switch. 
+Launch EyeMine, right click on the keyboard and select "Settings". On the "Pointing & Selecting" tab -> Selection -> "Key selection source", select "Keyboard key" and choose the "Key selection keyboard key" to match what your switch is set up to use (e.g. Tab). You may also want to change "Point selection source" if you want to use your switch for mouse clicks. Save your changes, and EyeMine will restart. Now you can click on keys by looking at them and clicking your switch. 
 
 ## Multiple switches
 If you are able to use more than one switch, you can combine the above methods to use or set up more switch control. To see which mouse/key commands to use for Minecraft functionality, launch Minecraft and select Options -> Controls. Be warned that if you change any controls here (for instance to match your switch settings) then the corresponding keys in EyeMine won't work any more. 
