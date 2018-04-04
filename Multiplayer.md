@@ -1,3 +1,5 @@
+You can play Minecraft with a friend either by sharing the controls or by both playing as separate players in the same world.
+
 ## Collaborative playing
 New players may wish to play jointly with a friend, who can use a keyboard/mouse to share controls. How you split the controls is up to you, but here are some suggestions to get you started. You may wish to consult the Minecraft eyegaze controls in Minecraft -> Options -> Controls to find what keys are used for different actions. 
 
