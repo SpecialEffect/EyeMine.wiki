@@ -13,6 +13,9 @@ The dwell settings can be configured in the EyeMine settings menu. Right click o
 If you are spinning round too fast (or too slowly) in Minecraft while using "Look with Gaze", you can decrease/increase sensitivity with the left/right arrow keys on a physical keyboard. 
 If you are walking too fast (or too slowly) you can decreas/increase the walking speed with down/up arrow keys on a physical keyboard.
 
+### When I look at Minecraft, it enters the Minecraft menu. 
+If you are using your eye tracker to control your mouse using your eye tracker's software (for instance EyeMousePlay with MyGaze) then make sure it is not configured to click on dwell. You need to only control the mouse cursor position, with no click actions. 
+
 ### Minecraft is slow or glitchy
 See [Graphics settings](Graphics-settings) for some tips.
 
