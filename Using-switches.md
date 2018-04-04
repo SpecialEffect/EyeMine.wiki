@@ -1,4 +1,4 @@
-If you can operate one or more switches, you can combine eye gaze with switch control for easier interaction. There are a few options.
+If you can operate one or more switches, you can combine eye gaze with switch control for easier interaction. There are a few options depending on your preferences.
 
 ## Option 1: single switch for mining/building
 This option will give you easy access to the most important functions in Minecraft - mining and building, but you'll still be using "dwell" to select keys on the EyeMine keyboard. 
