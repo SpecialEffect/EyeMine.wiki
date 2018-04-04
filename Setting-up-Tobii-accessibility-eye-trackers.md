@@ -1,1 +1,22 @@
-coming soon!
+Tobii accessibility eye trackers such as the Tobii REX, Tobii PCEye Go, Tobii X2-30, Tobii X2-60 are supported by EyeMine using the EyeX engine. The PCEyeGo requires a minimum firmware version, see the bottom of this page for more information. 
+
+## Install the EyeX engine
+Download and install the latest EyeX engine from the Tobii website: [Tobii downloads](https://tobiigaming.com/getstarted/). You will need to turn on the EyeX engine whenever you use EyeMine.
+
+## Turn off Windows control
+We are using the EyeX engine to talk directly to EyeMine. It's important that Tobii Windows Control is **not** also controlling your mouse, otherwise this will interfere with EyeMine. When you want to play EyeMine, turn the EyeX engine on and Windows control off. 
+
+## Set up EyeMine
+* The first time you use your eye tracker with EyeMine you will need to tell EyeMine which device to use. Open EyeMine Settings (by right clicking on EyeMine and clicking "Settings") and select the "Pointing & Selecting" tab.
+* Change the "Source" (under "Pointing") to the name of your tracking device (or 'EyeX' if your specific camera isn't listed). 
+* Click "OK" to save your changes. EyeMine may need to restart, but your changes will be saved.
+* When EyeMine starts up again it will be listening to your eye tracker so try looking around rather than using the mouse cursor to make key selections.
+
+## PCEyeGo firmware requirements
+The PCEyeGo requires a minimum firmware of version 1.1.5 or later in order to work with the EyeX engine (and hence EyeMine)
+
+To check your firmware version, open **Gaze Interaction Settings** and go to System Information. It should list the Eye tracker firmware version. If this is less than 1.1.5, you may be able to upgrade by clicking the "Upgrade" button. If the button is not enabled, run the **PCEyeGo Update Notifier**. If you still can't upgrade, email support@tobii.com, or check out the forum discussions below:
+
+1. http://developer.tobii.com/community/forums/topic/is-eyex-controller-same-as-tobii-pceye-go/
+2. http://developer.tobii.com/community/forums/topic/tobii-gaze-sdk-with-pceye-go/
+3. http://developer.tobii.com/community/forums/topic/eye-x-with-tobii-pceye-go/
