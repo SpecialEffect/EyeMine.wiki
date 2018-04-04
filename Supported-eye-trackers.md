@@ -26,5 +26,5 @@ If you are unsure of whether your eyetracker is supported, you can try it out wi
 
 ² The PCEye Go must have firmware version 1.1.5 or later - see [[Using the PCEye-Go-tracker|Using-the-Tobii-PCEye-Go-tracker]]
 
-³ This may not apply to head-movement based trackers, if they move the cursor with relative movements, but if you try it out, please let us know!
+³ This may not apply to head-movement based trackers, since EyeMine relies on fairly quick gaze changes between the Minecraft window and the EyeMine keyboard.
 
