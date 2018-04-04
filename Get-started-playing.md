@@ -29,4 +29,4 @@ If you have already installed everything according to the [[Installation|Install
 ## Levelling up
 - Once you're comfortable with the basic workings of EyeMine, you should try playing in the "EyeGaze Quests" world. This is set up with some suggestions of activities to try, aimed at EyeGaze users. 
 - If you are having no trouble with selecting the large EyeMine buttons on the Intro keyboard, try out the "Minecraft Intermediate" keyboard for more actions.
-- If you want to continue using large buttons, get super comfortable with how it works and then move onto the "Intro++" keyboard which has extra pages which allow you to build.
+- If you want to continue using large buttons, first get super comfortable with how it works and then move onto the "Intro++" keyboard which has extra pages which allow you to build.
