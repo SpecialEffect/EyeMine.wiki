@@ -5,6 +5,8 @@
 **User guides:**
 * [Installation](Installation)
 * [Get started playing](Get-started-playing)
+* [Setting up your eye tracker](Setting-up-your-eyetracker)
+* [Using switches](Using-switches)
 
 **Technical info:**
 * [System requirements](System-requirements)
@@ -14,10 +16,6 @@
 * [Minecraft slow or glitchy]()
 * [Having trouble looking up]()
 * [Spinning around]()
-
-**Advanced setup:**
-* [Setting up your eye tracker](Setting-up-your-eyetracker)
-* [Using switches](Using-switches)
 
 **Advanced Minecraft setup:**
 * [Game settings](Game-settings)
