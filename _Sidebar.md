@@ -16,10 +16,10 @@
 * [Spinning around]()
 
 **Advanced eyetracker setup:**
-* [Setting up Tobii gaming eye trackers](Tobii-gaming-setup)
-* [Setting up Tobii accessibility eye trackers](Tobii-accessibility-setup)
-* [Setting up MyGaze eye trackers](MyGaze-setup)
-* [Setting up unsupported eyetrackers](Unsupported-setup)
+* [Setting up Tobii gaming eye trackers](Setting-up-Tobii-gaming-eye-trackers)
+* [Setting up Tobii accessibility eye trackers](Setting-up-Tobii-accessibility-eye-trackers)
+* [Setting up MyGaze eye trackers](Setting-up-MyGaze-eye-trackers)
+* [Setting up unsupported eyetrackers](Setting-up-unsupported-eyetrackers)
 * [Using switches](Using-switches)
 
 **Advanced Minecraft setup:**
