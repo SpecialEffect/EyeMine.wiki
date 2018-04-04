@@ -9,5 +9,5 @@ By default it will always be daytime in your eyegaze worlds. To change this, typ
 By default it is always clear weather in your eyegaze worlds. To change this, type "/gamerule doWeatherCycle true" or "/gamerule doWeatherCycle false".
 
 ### Inventory
-By default you will keep everything in your inventory if you die and respawn. To change this, type "/gamerule keepInventory true" or "/gamerule keepInventory false".
+By default you will keep everything in your inventory if you die and respawn. To change this, type "/gamerule keepInventory false" or "/gamerule keepInventory true".
 
