@@ -30,7 +30,7 @@ On one of the computers:
 1. Open the world you want to play (Single Player -> Select World -> Play Selected World)
 2. Once the world has loaded, press Escape to access the game menu.
 3. Click "Open to LAN"
-4. Change to Game Mode: Creative and Allow Cheats: On and click "Start LAN world"
+4. Change to _Game Mode: Creative_ and _Allow Cheats: On_ and click "Start LAN world"
 
 On the other computer:
 
