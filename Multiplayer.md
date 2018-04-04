@@ -36,8 +36,7 @@ On the other computer:
 
 1. Launch Minecraft, and select Multiplayer
 2. After a moment, you should see an entry "LAN world". Select this and click "Join Server"
-  * If nothing appears in the list, you will need to debug your network. Check out some suggestions here:
-  * [How to troubleshoot Minecraft LAN game problems](https://www.howtogeek.com/242375/how-to-troubleshoot-minecraft-lan-game-problems/)
+  * If nothing appears in the list, you will need to debug your network. Check out some suggestions here: [How to troubleshoot Minecraft LAN game problems](https://www.howtogeek.com/242375/how-to-troubleshoot-minecraft-lan-game-problems/)
 3. You should now both appear in the same world
 
 ## Minecraft Realms
