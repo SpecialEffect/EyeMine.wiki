@@ -9,6 +9,7 @@ EyeMine works directly with several different eye trackers, and can be made comp
 ## Assistive eye trackers
 * [MyGaze](http://www.mygaze.com/products/mygaze-n/) - using EyeMouse Play software for mouse emulation
 * [Tobii REX ¹](http://www.tobii.com/en/eye-experience/buy/buy-rex/)
+* [Tobii PC Eye Mini ¹](https://www.tobiidynavox.com/en-GB/devices/Eye-Gaze-Devices/PCEye-Mini/)
 * [Tobii PCEye Go ¹ ²](http://www.tobiiati-webshop.com/products/tobii-pceye-go)
 * [Tobii X2-30 ¹](http://www.tobii.com/en/eye-tracking-research/global/products/hardware/tobii-x2-30-eye-tracker/)
 * [Tobii X2-60 ¹](http://www.tobii.com/en/eye-tracking-research/global/products/hardware/tobii-x2-60-eye-tracker/)
