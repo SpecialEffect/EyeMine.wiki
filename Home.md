@@ -23,7 +23,7 @@ If you are able to use eye gaze to select smaller buttons, you can work your way
 
 For more information, see [Different interaction levels](Different-interaction-levels)
 ## System Requirements
-- You need a Windows PC running at least Windows 7.
+- You need a Windows PC running at least Windows 7. EyeMine is not compatible with Minecraft on mobile or gaming consoles.
 - Your computer must have the minimum spec for Minecraft: [Minecraft requirements](https://help.mojang.com/customer/en/portal/articles/325948-minecraft-system-requirements) 
 - For full functionality, one of the eye-trackers listed here: [Supported eye-trackers](Supported-eye-trackers)
   - For more limited functionality, you may use any eye tracker that comes with it's own software that allows you to control the mouse. See [Mouse emulation](Mouse-emulation) for more details.
