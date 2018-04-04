@@ -2,7 +2,7 @@
 
 Due to the fact that EyeMine is a new application Windows will warn people installing it that it may not be trustworthy. Don't worry - it doesn't mean that the installer you are using has been compromised. Click "MORE INFO" and then "RUN ANYWAY" and the installation/run will continue normally. 
 
-### When I try to download, install or run EyeMine my virus scanner complains that OptiKey may be a virus
+### When I try to download, install or run EyeMine my virus scanner complains that EyeMine may be a virus
 
 It isn't. Some overly zealous virus scanners mistake the keyboard simulation logic in OptiKey for a keylogger, but there is no nasty stuff in the code (which is all available anyway as the project is 100% open-source).
 
