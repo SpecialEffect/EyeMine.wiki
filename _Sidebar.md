@@ -15,11 +15,8 @@
 * [Having trouble looking up]()
 * [Spinning around]()
 
-**Advanced eyetracker setup:**
-* [Setting up Tobii gaming eye trackers](Setting-up-Tobii-gaming-eye-trackers)
-* [Setting up Tobii accessibility eye trackers](Setting-up-Tobii-accessibility-eye-trackers)
-* [Setting up MyGaze eye trackers](Setting-up-MyGaze-eye-trackers)
-* [Setting up unsupported eyetrackers](Setting-up-unsupported-eyetrackers)
+**Advanced setup:**
+* [Setting up your trackers](Setting-up-your-eyetracker)
 * [Using switches](Using-switches)
 
 **Advanced Minecraft setup:**
