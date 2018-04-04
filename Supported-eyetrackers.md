@@ -1,0 +1,26 @@
+EyeMine works directly with several different eye trackers, and can be made compatible with any eye tracker that can be used to control the mouse.  
+
+## Low cost gaming eye trackers
+* [Tobii Eye Tracker 4C](https://tobiigaming.com/eye-tracker-4c/) - recommended for new purchases
+* [Tobii EyeX](https://tobiigaming.com/product/tobii-eyex/) - this has been rebranded the Tobii EyeTracker 4C
+* [Steelseries Sentry](https://steelseries.com/gaming-controllers/sentry) - this is also a rebranded EyeX
+* [The EyeTribe](http://theeyetribe.com/theeyetribe.com/about/index.html) - this is no longer for sale 
+
+## Assistive eye trackers
+* [MyGaze](http://www.mygaze.com/products/mygaze-n/) - using EyeMouse Play software for mouse emulation
+* [Tobii REX ¹](http://www.tobii.com/en/eye-experience/buy/buy-rex/)
+* [Tobii PCEye Go ¹ ²](http://www.tobiiati-webshop.com/products/tobii-pceye-go)
+* [Tobii X2-30 ¹](http://www.tobii.com/en/eye-tracking-research/global/products/hardware/tobii-x2-30-eye-tracker/)
+* [Tobii X2-60 ¹](http://www.tobii.com/en/eye-tracking-research/global/products/hardware/tobii-x2-60-eye-tracker/)
+* [EyeTech TM5 mini eye tracker](http://www.eyetechds.com/tm5-mini-assistive-tech.html) - using mouse emulation
+
+## Built-in eye trackers in gaming laptops
+EyeMine should work with any laptop that contains an EyeX-based eye tracker, such as the Acer vNitro, Alienware 17, MSI GT72, Predator XB271HUT, XB271HUT Tobii, Predator 21X or Predator Z271T. This has not been tested. 
+
+## Other eye trackers
+* If your eye tracker can control the mouse (move the cursor to where you are looking), it should be compatible with EyeMine in mouse emulation mode. This is unlikely to apply to head-movement based trackers, if they move the cursor with relative movements. 
+
+¹ All Tobii accessibility eye trackers must be used with the Tobii EyeX Engine available for download at [Tobii EyeX downloads](https://tobiigaming.com/getstarted/). See [[Setting-up-Tobii-eye-trackers|Setting up Tobii eyetrackers]]. 
+
+² The PCEye Go must have firmware version 1.1.5 or later - see [[Using the PCEye-Go-tracker|Using-the-Tobii-PCEye-Go-tracker]]
+
