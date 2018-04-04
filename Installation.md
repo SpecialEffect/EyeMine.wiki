@@ -2,7 +2,7 @@ There are a few different elements that need to be installed before you can get 
 
 Note that you require an internet connection for several parts of this installation process.
 
-If you have already installed an earlier version of EyeMine, you can skip the earlier steps and only follow the instructions for **Eye Gaze mods and custom setup** and **EyeMine**. 
+If you have already installed an earlier version of EyeMine, you can skip the **Minecraft** and **Minecraft Forge** steps and only update the Eye Gaze mod and EyeMine.
 
 # Minecraft
 Install Minecraft:Java Edition from the [Minecraft download page](https://minecraft.net/en-us/download/). You will also need to buy an account, if you don't already have one. This can be purchased at the [Minecraft homepage](https://minecraft.net/en-us/) or from your favourite game retailer.
