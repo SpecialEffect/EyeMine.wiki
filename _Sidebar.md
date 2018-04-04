@@ -12,10 +12,7 @@
 * [System requirements](System-requirements)
 * [Supported eye trackers](Supported-eye-trackers)
 
-**Troubleshooting:**
-* [Minecraft slow or glitchy]()
-* [Having trouble looking up]()
-* [Spinning around]()
+**[Troubleshooting FAQs](Troubleshooting FAQs):**
 
 **Advanced Minecraft setup:**
 * [Game settings](Game-settings)
