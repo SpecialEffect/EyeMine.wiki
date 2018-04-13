@@ -1,1 +1,1 @@
-coming soon!
+Eye-controlled survival mode is coming soon!
