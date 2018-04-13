@@ -6,7 +6,7 @@ EyeMine is developed by [SpecialEffect](http://www.specialeffect.org.uk/), a UK 
 
 EyeMine is unofficial and not approved or endorsed by Minecraft.
 
-[promo video to go here]
+[![YouTube demo](https://github.com/SpecialEffect/EyeMine/wiki/images/promo.png)](https://www.youtube.com/watch?v=YgibEGdjt9Y&vq=hd1080 "EyeMine promo on youtube")
 
 ## Access requirements
 EyeMine is designed to provide access to Minecraft for a wide range of abilities. It is currently targeted at 3 different levels of eye-gaze access, and users can move up through the levels as they progress. 
