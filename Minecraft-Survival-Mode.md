@@ -1,1 +1,1 @@
-Eye-controlled survival mode is coming soon!
+Eye-controlled survival mode is coming soon! If you want to be a beta-tester, send an email to [eyemine@specialeffect.org.uk](mailto:eyemine@specialeffect.org.uk)
