@@ -25,7 +25,7 @@ If you are unsure of whether your eyetracker is supported, you can try it out wi
 
 <br/>
 
-¹ All Tobii accessibility eye trackers must be used with the Tobii EyeX Engine available for download at [Tobii EyeX downloads](https://tobiigaming.com/getstarted/). See [[Setting-up-Tobii-eye-trackers|Setting up Tobii eyetrackers]]. 
+¹ All Tobii accessibility eye trackers must be used with the Tobii EyeX Engine available for download at [Tobii EyeX downloads](https://tobiigaming.com/getstarted/). See [[Setting-up-Tobii-accessibility-eye-trackers|Setting up Tobii accessibility eye trackers]]. 
 
 ² The PCEye Go must have firmware version 1.1.5 or later - see [[Using the PCEye-Go-tracker|Using-the-Tobii-PCEye-Go-tracker]]
 
