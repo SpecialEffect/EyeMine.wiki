@@ -16,7 +16,7 @@ EyeMine works directly with several different eye trackers, and can be made comp
 * [EyeTech TM5 mini eye tracker](http://www.eyetechds.com/tm5-mini-assistive-tech.html) - using mouse emulation
 
 ## Built-in eye trackers in gaming laptops
-EyeMine should work with any laptop that contains an EyeX-based eye tracker, such as the Acer vNitro, Alienware 17, MSI GT72, Predator XB271HUT, XB271HUT Tobii, Predator 21X or Predator Z271T.** This has not been tested. **
+EyeMine should work with any laptop that contains an EyeX-based eye tracker, such as the Acer vNitro, Alienware 17, MSI GT72, Predator XB271HUT, XB271HUT Tobii, Predator 21X or Predator Z271T. It has been tested on an Alienware 17.
 
 ## Other eye trackers
 If your eye tracker can control the mouse (move the cursor to where you are looking), it should be compatible with EyeMine in mouse emulation mode³.
@@ -25,9 +25,9 @@ If you are unsure of whether your eyetracker is supported, you can try it out wi
 
 <br/>
 
-¹ All Tobii accessibility eye trackers must be used with the Tobii EyeX Engine available for download at [Tobii EyeX downloads](https://tobiigaming.com/getstarted/). See [[Setting-up-Tobii-eye-trackers|Setting up Tobii eyetrackers]]. 
+¹ All Tobii accessibility eye trackers must be used with the Tobii EyeX Engine available for download at [Tobii EyeX downloads](https://tobiigaming.com/getstarted/). See [[Setting up Tobii accessibility eye trackers|Setting-up-Tobii-accessibility-eye-trackers]]. 
 
-² The PCEye Go must have firmware version 1.1.5 or later - see [[Using the PCEye-Go-tracker|Using-the-Tobii-PCEye-Go-tracker]]
+² The PCEye Go must have firmware version 1.1.5 or later - see [[Using the PCEye Go tracker|Using-the-Tobii-PCEye-Go-tracker]]
 
 ³ This may not apply to head-movement based trackers, since EyeMine relies on fairly quick gaze changes between the Minecraft window and the EyeMine keyboard.
 
