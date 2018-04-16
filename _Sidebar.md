@@ -10,6 +10,7 @@
 * [Setting up your eye tracker](Setting-up-your-eyetracker)
 * [Different interaction levels](Different-interaction-levels)
 * [Using switches](Using-switches)
+* [Building in Minecraft](Building)
 * [Troubleshooting FAQs](Troubleshooting-FAQs)
 
 **Technical info:**
