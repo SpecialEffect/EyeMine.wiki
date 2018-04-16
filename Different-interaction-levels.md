@@ -23,5 +23,5 @@ If you can use eye gaze to select much smaller buttons, the **Minecraft Advanced
 ![Advanced keyboard](https://github.com/SpecialEffect/EyeMine/wiki/images/advanced1.png)
 
 ## Expert interaction
-Most of our users play only in Minecraft Creative Mode, where monsters can't kill you and you have access to any building material you want. If you're feeling ambitious, it is also possible to use EyeMine to pit your skills against [Minecraft Survival Mode](Minecraft-Survival-Mode), where you have to mine all your materials, find food and keep yourself safe from monsters. This requires that you can use the smallest buttons shown above, and that you can interact quickly with the game. 
+Most of our users play only in Minecraft Creative Mode, where monsters can't kill you and you have access to any building material you want. If you're feeling ambitious, it is also possible to use EyeMine to pit your skills against [Minecraft Survival Mode](Survival), where you have to mine all your materials, find food and keep yourself safe from monsters. This requires that you can use the smallest buttons shown above, and that you can interact quickly with the game. 
 
