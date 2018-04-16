@@ -1,0 +1,1 @@
+The EyeMine project is completely open source. The EyeMine keyboard app is built in C# with the .NET framework. It also requires a mod, which is built in java using the forge modding environment. If you would like to contribute to either, please email us at [eyemine@specialeffect.org.uk](mailto:eyemine@specialeffect.org.uk)
