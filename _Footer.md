@@ -1,0 +1,1 @@
+EyeMine is a fork of the [OptiKey](https://github.com/OptiKey/OptiKey/) project. OptiKey offers full computer control and speech for advanced eye gaze users.
