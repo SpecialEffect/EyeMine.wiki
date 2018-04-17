@@ -4,7 +4,7 @@ EyeMine is a project that allows you to play Minecraft using only eye control. I
 
 EyeMine is developed by [SpecialEffect](http://www.specialeffect.org.uk/), a UK based charity which uses video games and technology to enhance the quality of life of people with disabilities. The project is entirely open-source and free to use for anyone with a Minecraft account. 
 
-EyeMine is unofficial and not approved or endorsed by Minecraft.
+EyeMine is unofficial and not approved by Minecraft.
 
 [![YouTube demo](https://github.com/SpecialEffect/EyeMine/wiki/images/promo.png)](https://www.youtube.com/watch?v=YgibEGdjt9Y&vq=hd1080 "EyeMine promo on youtube")
 
