@@ -1,16 +1,16 @@
 EyeMine works directly with several different eye trackers, and can be made compatible with any eye tracker that can be used to control the mouse.  
 
 ## Low cost gaming eye trackers
-* [Tobii Eye Tracker 4C](https://tobiigaming.com/eye-tracker-4c/) - recommended for new purchases
-* [Tobii EyeX](https://tobiigaming.com/product/tobii-eyex/) - this has been rebranded the Tobii EyeTracker 4C
-* [Steelseries Sentry](https://steelseries.com/gaming-controllers/sentry) - this is also a rebranded EyeX
+* [Tobii Eye Tracker 4C](https://tobiigaming.com/eye-tracker-4c/) - currently available
+* [Tobii EyeX](https://tobiigaming.com/product/tobii-eyex/) - legacy model which came before the Tobii EyeTracker 4C. This is no longer for sale
+* [Steelseries Sentry](http://developer.tobii.com/introducing-steelseries-sentry-eye-tracker/) - this is no longer for sale
 * [The EyeTribe](http://theeyetribe.com/theeyetribe.com/about/index.html) - this is no longer for sale 
 
 ## Assistive eye trackers
 * [MyGaze](http://www.mygaze.com/products/mygaze-n/) - using EyeMouse Play software for mouse emulation
-* [Tobii REX ¹](http://www.tobii.com/en/eye-experience/buy/buy-rex/)
 * [Tobii PC Eye Mini ¹](https://www.tobiidynavox.com/en-GB/devices/Eye-Gaze-Devices/PCEye-Mini/)
 * [Tobii PCEye Go ¹ ²](http://www.tobiiati-webshop.com/products/tobii-pceye-go)
+* [Tobii REX ¹](http://www.tobii.com/en/eye-experience/buy/buy-rex/)
 * [Tobii X2-30 ¹](http://www.tobii.com/en/eye-tracking-research/global/products/hardware/tobii-x2-30-eye-tracker/)
 * [Tobii X2-60 ¹](http://www.tobii.com/en/eye-tracking-research/global/products/hardware/tobii-x2-60-eye-tracker/)
 * [EyeTech TM5 mini eye tracker](http://www.eyetechds.com/tm5-mini-assistive-tech.html) - using mouse emulation
