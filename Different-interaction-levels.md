@@ -1,7 +1,7 @@
 When you launch EyeMine you will see several options to suit your eye gaze abilities. If you are not already an expert eyegaze user it is recommended that you start with the simpler keyboards and work your way up to the more advanced keyboards.
 
 ## Basic interaction
-If you can use eye gaze to select a square button that about 1/4 of the height of your monitor, then you're good to go! You should be able to:
+If you can use eye gaze to select a square button reliably that is about 1/4 of the height of your monitor, then you should be able to:
 - explore a Minecraft world, by walking and flying around
 - mine and explore underground
 - attack monsters and animals
