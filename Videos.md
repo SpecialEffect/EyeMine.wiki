@@ -9,7 +9,7 @@ All the EyeMine tutorials can be found on the SpecialEffect EyeMine [youtube pla
 [![Tobii demo](https://github.com/SpecialEffect/EyeMine/wiki/images/first_time_tobii.png)](https://www.youtube.com/watch?v=G2xEvNjTEE4&vq=hd1080 "Tobii getting started on Youtube")
 
 ## Get started playing Minecraft with a MyGaze eye tracker
-[![MyGaze demo](https://github.com/SpecialEffect/EyeMine/wiki/images/first_time_tobii.png)](https://www.youtube.com/watch?v=7XFikOoCVz4&vq=hd1080 "MyGaze getting started on Youtube")
+[![MyGaze demo](https://github.com/SpecialEffect/EyeMine/wiki/images/mygaze_intro.png)](https://www.youtube.com/watch?v=7XFikOoCVz4&vq=hd1080 "MyGaze getting started on Youtube")
 
 ## Building using the Intro++ keyboard
 [![Building demo](https://github.com/SpecialEffect/EyeMine/wiki/images/building-video.png)](https://www.youtube.com/watch?v=Cws0Ett4-oQ&vq=hd1080 "Building tutorial on Youtube")
