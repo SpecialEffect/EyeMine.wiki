@@ -10,7 +10,10 @@ It isn't. Some overly zealous virus scanners mistake the keyboard simulation log
 The dwell settings can be configured in the EyeMine settings menu. Right click on EyeMine to launch the Settings, select Pointing & Selecting -> Selection -> change Key fixation time to complete (ms). You can also configure it to use a switch instead of dwell, as detailed in [Using switches](Using-switches)
 
 ### I'm moving too fast
-If you are spinning round too fast (or too slowly) in Minecraft while using "Look with Gaze", you can decrease/increase sensitivity with the left/right arrow keys on a physical keyboard. 
+If you're spinning round *really* fast when using "Look with Gaze" (for instance you are always looking at the sky or the ground) then it's likely you are running the wrong version of Minecraft. You need to select the Forge version with the EyeGaze mod installed. To test, hit Escape -> Mod Options and see if the EyeGaze mod is in the list. If it's not, close Minecraft and start again, making sure you select "forge" in the Minecraft Launcher before hitting the big green PLAY button.
+
+If you are spinning round a little too fast (or too slowly) in Minecraft while using "Look with Gaze", you can decrease/increase sensitivity with the left/right arrow keys on a physical keyboard. 
+
 If you are walking too fast (or too slowly) you can decrease/increase the walking speed with down/up arrow keys on a physical keyboard.
 
 ### When I look at Minecraft, it exits the game and enters the Minecraft menu. 
@@ -29,7 +32,7 @@ If this is occurring often, you may want to turn down your [Graphics settings](G
 ### Once I’m looking at the floor I can’t look up again
 Make sure you're moving your eyes, not your head! Look at the Minecraft screen between the centre crosshair and the top of the Minecraft window and let it drag your view up again.  
 
-### I keep spinning round when I look at the OptiKey keyboard
+### I keep spinning round when I look at the EyeMine keyboard
 This probably means you are playing the wrong version of Minecraft. You need to select the Forge version with the EyeGaze mod installed. To test, hit Escape -> Mod Options and see if the EyeGaze mod is in the list. If it's not, close Minecraft and start again, making sure you select "forge" in the Minecraft Launcher before hitting the big green PLAY button.
 
 ### Why does night time never come?
