@@ -11,7 +11,7 @@ In the main Minecraft menu, go to Mods, and select EyeGaze from the list. Click 
 When you first install EyeMine it should default to using mouse control. If it's not using mouse input for selecting icons, right click on the EyeMine keyboard and open the Settings. In the 'Pointing and Selecting' menu, change the input source to 'Mouse Position'. 
 
 <p align="center">
-  <img src='https://github.com/SpecialEffect/EyeMine/wiki/images/eyemine-settings-mouse.gif'/>
+  <img src='https://github.com/SpecialEffect/EyeMine/wiki/images/change_input_source.gif'/>
 </p>
 
 # Use Windows Control for mouse emulation
