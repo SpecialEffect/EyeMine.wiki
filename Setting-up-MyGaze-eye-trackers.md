@@ -13,7 +13,7 @@ In the main Minecraft menu, go to Mods, and select EyeGaze from the list. Click 
 When you first install EyeMine it should default to using mouse control. If it's not using mouse input for selecting icons, right click on the EyeMine keyboard and open the Settings. In the 'Pointing and Selecting' menu, change the input source to 'Mouse Position'. 
 
 <p align="center">
-  <img src='https://github.com/SpecialEffect/EyeMine/wiki/images/eyemine-settings-mouse.gif'/>
+  <img src='https://github.com/SpecialEffect/EyeMine/wiki/images/change_input_source.gif'/>
 </p>
 
 # Use EyeMouse Play to control the mouse
@@ -26,4 +26,7 @@ Make sure your eye tracker is calibrated. Launch the EyeMouse Play application a
 </p>
 
 ## Get started playing Minecraft with a MyGaze eye tracker
+
+<p align="center">
 [![MyGaze demo](https://github.com/SpecialEffect/EyeMine/wiki/images/mygaze_intro.png)](https://www.youtube.com/watch?v=7XFikOoCVz4&vq=hd1080 "MyGaze getting started on Youtube")
+</p>
