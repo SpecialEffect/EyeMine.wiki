@@ -16,7 +16,7 @@
 **Technical info:**
 * [System requirements](System-requirements)
 * [Supported eye trackers](Supported-eye-trackers)
-
+* [Supported assistive PCs](Supported-assistive-PCs)
 
 **Advanced Minecraft setup:**
 * [Game settings](Game-settings)
