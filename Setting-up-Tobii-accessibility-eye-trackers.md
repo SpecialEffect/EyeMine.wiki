@@ -1,8 +1,8 @@
 Many of the more recent Tobii accessibility eye trackers such as the Tobii REX, Tobii PCEye Go, Tobii PcEye Mini, Tobii X2-30, Tobii X2-60 are supported by EyeMine using the EyeX engine. The PCEyeGo requires a minimum firmware version, see the bottom of this page for more information. 
 
-If you want to use an older Tobii PCEye (i.e. not the PCEyeGo) then you will have to use windows control to do mouse emulation, following the instructions at [Setting up eyetrackers with mouse emulation](Setting-up-eyetrackers-with-mouse-emulation). Your gameplay will be slightly more limited than the officially supported eye trackers.
+If you want to use an older Tobii PCEye (i.e. not the PCEyeGo) then you will have to use windows control to do mouse emulation, following the instructions at [Using Tobii eye trackers with Windows control](Using-Tobii-eye-trackers-with-Windows-control). Your gameplay will be slightly more limited  in advanced features compared to the officially supported eye trackers, but as a beginner you won't miss out.
 
-> **## Warning for PCEyeGo users 04/05/2018**: We have had reports that the PCEyeGo is not working with the latest Tobii software as detailed below. We are looking into this. For now we recommend you use mouse emulation instead, as described at [Setting up eyetrackers with mouse emulation](Setting-up-eyetrackers-with-mouse-emulation). 
+> **## Warning for PCEyeGo users 04/05/2018**: We have had reports that the PCEyeGo is not working with the latest Tobii software as detailed below. We are looking into this. For now we recommend you use mouse emulation instead, as described at [Using Tobii eye trackers with Windows control](Using-Tobii-eye-trackers-with-Windows-control). 
 
 ## Install the EyeX software
 Download and install the latest software from the Tobii website: [Tobii downloads](https://tobiigaming.com/getstarted/). This was previously called the "EyeX engine" and is now branded "Tobii Eyetracking Core software". You will need to launch/turn on the "Tobii Eye Tracking" app (previously called "EyeX") each time you want to play EyeMine. 
