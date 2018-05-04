@@ -38,4 +38,8 @@ This probably means you are playing the wrong version of Minecraft. You need to 
 ### Why does night time never come?
 When you create a new world with the EyeMine mod installed, it automatically changes some world settings to make eye gaze playing simpler. If you are more experienced, you may wish to change them back. See [Game settings](Game-settings). 
 
-For support, please email: eyemine@specialeffect.org.uk
+### Having problems that aren't answered here?
+Please email [eyemine@specialeffect.org.uk](mailto:eyemine@specialeffect.org.uk) and include details of:
+* What computer are you using?
+* What eye tracker are you using?
+* Are you using any software to control the mouse?
