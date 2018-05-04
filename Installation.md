@@ -5,7 +5,9 @@ Note that you require an internet connection for several parts of this installat
 If you have already installed an earlier version of EyeMine, you can skip the **Minecraft** and **Minecraft Forge** steps and only update the Eye Gaze mod and EyeMine.
 
 # Minecraft
-Install Minecraft:Java Edition from the [Minecraft download page](https://minecraft.net/en-us/download/). You will also need to buy an account, if you don't already have one. This can be purchased at the [Minecraft homepage](https://minecraft.net/en-us/) or from your favourite game retailer.
+Install Minecraft:Java Edition from the [Minecraft download page](https://minecraft.net/en-us/download/). You will also need to create an account, if you don't already have one. After creating a free account you will be able to try Minecraft completely free for a limited period. Once you're happy that EyeMine is working for you, you will need to buy a proper Minecraft account, which is less than £20. Make sure you buy Minecraft - Java Edition for PC and Mac.
+
+This can be purchased at the [Minecraft homepage](https://minecraft.net/en-us/) or from your favourite game retailer.
 
 ## Installation notes
 - Download and run the installer
