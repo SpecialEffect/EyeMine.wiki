@@ -26,7 +26,6 @@ Make sure your eye tracker is calibrated. Launch the EyeMouse Play application a
 </p>
 
 ## Get started playing Minecraft with a MyGaze eye tracker
+For a video guide, see below:
 
-<p align="center">
-[![MyGaze demo](https://github.com/SpecialEffect/EyeMine/wiki/images/mygaze_intro.png)](https://www.youtube.com/watch?v=7XFikOoCVz4&vq=hd1080 "MyGaze getting started on Youtube")
-</p>
+[Get started playing with MyGaze](https://www.youtube.com/watch?v=7XFikOoCVz4&vq=hd1080)
