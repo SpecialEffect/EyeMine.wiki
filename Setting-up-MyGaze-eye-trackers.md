@@ -5,6 +5,9 @@ All of the setup steps are shown more clearly in the full introductory video bel
 # Set up Minecraft to use mouse emulation
 In the main Minecraft menu, go to Mods, and select EyeGaze from the list. Click 'Config' -> 'Basic options' and turn on 'Enable mouse emulation compatibility mode'.
 
+
+> NOTE: Occasionally the Mod list in Minecraft does not allow you to click on "Eye Gaze". If this happens, restart Minecraft and try again!
+
 <p align="center">
   <img src='https://github.com/SpecialEffect/EyeMine/wiki/images/mod-options-mouse-em.gif'/>
 </p>
