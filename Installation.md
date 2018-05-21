@@ -19,7 +19,7 @@ This can be purchased at the [Minecraft homepage](https://minecraft.net/en-us/) 
 - Close the Minecraft Launcher before continuing
 
 # EyeMine installers
-Download the latest installer: **[EyeMine-v1.0.17](https://github.com/SpecialEffect/EyeMine/releases/download/release%2F1.0.16/EyeMine-v1.0.17.zip)**
+Download the latest installer: **[EyeMine-v1.0.17](https://github.com/SpecialEffect/EyeMine/releases/download/release%2F1.0.17/EyeMine-v1.0.17.zip)**
 
 Unzip the downloaded file by right clicking on it and selecting "Extract all". 
 
