@@ -19,20 +19,20 @@ This can be purchased at the [Minecraft homepage](https://minecraft.net/en-us/) 
 - Close the Minecraft Launcher before continuing
 
 # EyeMine installers
-Download the latest installer: **[EyeMine-v1.0.16](https://github.com/SpecialEffect/EyeMine/releases/download/release%2F1.0.16/EyeMine-v1.0.16.zip)**
+Download the latest installer: **[EyeMine-v1.0.17](https://github.com/SpecialEffect/EyeMine/releases/download/release%2F1.0.16/EyeMine-v1.0.17.zip)**
 
 Unzip the downloaded file by right clicking on it and selecting "Extract all". 
 
-You will need the files in the resulting EyeMine-v1.0.16 folder for the following steps.
+You will need the files in the resulting EyeMine-v1.0.17 folder for the following steps.
 
 [(Watch a video of downloading and unzipping EyeMine)](https://www.youtube.com/watch?v=-8-5u1nD_ZU)
 
 # Minecraft Forge
-EyeMine uses a custom mod to make changes to Minecraft. For this to work, you need to install Minecraft Forge, v1.11.2, which we include in the EyeMine-v1.0.16 folder.
+EyeMine uses a custom mod to make changes to Minecraft. For this to work, you need to install Minecraft Forge, v1.11.2, which we include in the EyeMine-v1.0.17 folder.
 
 ## Installation notes
 [(Watch a video of installing Minecraft Forge)](https://www.youtube.com/watch?v=SWuTr-LNNvQ)
-- Open the unzipped EyeMine-v1.0.16 folder 
+- Open the unzipped EyeMine-v1.0.17 folder 
 - Run the installer _forge-1.11.2-13.20.0.2228-installer-win.exe_
 - Select "Install client" and "OK"
 - If the installer prompts you to install the Java Runtime, follow the link and install before running the forge installer again.
@@ -42,7 +42,7 @@ This will install the EyeGaze mod, set some defaults for Minecraft and install s
 
 ## Installation notes
 [(Watch a video of EyeGaze mod installation)]( https://www.youtube.com/watch?v=kvBBH2N51ao)
-- Open the unzipped EyeMine-v1.0.16 folder 
+- Open the unzipped EyeMine-v1.0.17 folder 
 - Run _install_specialeffect_mods.bat_
 - Once the installation has completed, launch Minecraft from your Desktop. 
 - Log in to the Minecraft Launcher with your account details
@@ -54,7 +54,7 @@ Finally, you need to install EyeMine itself, which gives you eye-controlled keyb
 
 ## Installation notes
 [(Watch a video of EyeMine installation)](https://www.youtube.com/watch?v=E5Q5bdghSiM)
-- Open the unzipped EyeMine-v1.0.16 folder 
+- Open the unzipped EyeMine-v1.0.17 folder 
 - Run the installer, _EyeMineInstaller.msi_
 - Follow the instructions at [Setting up your eyetracker](Setting-up-your-eyetracker) to configure EyeMine for your eye tracker.
 
