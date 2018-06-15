@@ -23,7 +23,7 @@ Building can be tricky for a new user. To begin with, you may want the eye-gaze 
 
 You can play EyeMine with a friend, if you are both on the same network (e.g. your home wifi).
 
-You do not both need to be using eye gaze to control Minecraft. If one of you is using a keyboard and mouse, you can play on any Mac or Windows PC. The eyegaze user(s) must use a Windows PC. You will each need your own Minecraft account to play in the same world together, and need to use the same version of Minecraft (currently EyeMine uses v1.11.2)
+You do not both need to be using eye gaze to control Minecraft. If one of you is using a keyboard and mouse, you can play on any Mac or Windows PC, but you must be using the Minecraft Java Edition. The eyegaze user(s) must use a Windows PC. You will each need your own Minecraft account to play in the same world together, and need to use the same version of Minecraft (currently EyeMine uses v1.11.2)
 
 Minecraft networking can be a bit tricky depending on your system/network/firewall. It should be as simple as the following:
 
