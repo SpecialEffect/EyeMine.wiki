@@ -2,7 +2,8 @@ EyeMine can be used in one of two ways - either working directly with your eye t
 
 If you are using EyeMine via mouse emulation, you need to change the setup in Minecraft in Mods -> Eye Gaze -> Config -> Basic options, where you need to set **Enable mouse emulation compatibility mode = true**. See [a video of setting Minecraft's mouse emulation compatibility mode](https://www.useloom.com/share/a3b10761af4e491aa4bcd15565cb23b4).
 
-If you are using EyeMine via native eye tracker support, you need to change the setup in EyeMine -> Settings -> Pointing and Selecting -> Pointing source to tell EyeMine what eye tracker you have.
+If you are using EyeMine via native eye tracker support, you need to change the setup in EyeMine -> Settings -> Pointing and Selecting -> Pointing source to tell EyeMine what eye tracker you have. See [a video of setting EyeMine's input source](https://www.useloom.com/share/a3b10761af4e491aa4bcd15565cb23b4).
+https://www.useloom.com/share/0ef04991a03c4875b6fb3ee416c7e179
 
 ## Eyetracker-specific instructions
 ### Tobii gaming eye trackers
