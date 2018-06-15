@@ -9,14 +9,14 @@ Details of how to set up your eye tracker are at [Setting up your eyetracker](Se
 * [The EyeTribe](http://theeyetribe.com/theeyetribe.com/about/index.html) - this is no longer for sale 
 
 ## Assistive eye trackers
-* [MyGaze](http://www.mygaze.com/products/mygaze-n/) - using mouse emulation
+* [MyGaze](http://www.mygaze.com/products/mygaze-n/)
 * [Tobii PC Eye Mini](https://www.tobiidynavox.com/en-GB/devices/Eye-Gaze-Devices/PCEye-Mini/)
 * [Tobii PCEye Go](http://www.tobiiati-webshop.com/products/tobii-pceye-go)
 * [Tobii REX](http://www.tobii.com/en/eye-experience/buy/buy-rex/)
 * [Tobii X2-30](http://www.tobii.com/en/eye-tracking-research/global/products/hardware/tobii-x2-30-eye-tracker/)
 * [Tobii X2-60](http://www.tobii.com/en/eye-tracking-research/global/products/hardware/tobii-x2-60-eye-tracker/)
-* [EyeTech TM5 mini eye tracker](http://www.eyetechds.com/tm5-mini-assistive-tech.html) - using mouse emulation
-* [Alea Intelligaze](https://thinksmartbox.com/product/alea-intelligaze/) - using mouse emulation
+* [EyeTech TM5 mini eye tracker](http://www.eyetechds.com/tm5-mini-assistive-tech.html)
+* [Alea Intelligaze](https://thinksmartbox.com/product/alea-intelligaze/)
 
 ## Built-in eye trackers in gaming laptops
 EyeMine should work with any laptop that contains an EyeX-based eye tracker, such as the Acer vNitro, Alienware 17, MSI GT72, Predator XB271HUT, XB271HUT Tobii, Predator 21X or Predator Z271T. It has been tested on an Alienware 17.
