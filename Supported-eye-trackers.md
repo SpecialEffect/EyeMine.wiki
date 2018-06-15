@@ -1,5 +1,7 @@
 EyeMine works directly with several different eye trackers, and can be made compatible with any eye tracker that can be used to control the mouse.  
 
+Details of how to set up your eye tracker are at [Setting up your eyetracker](Setting-up-your-eyetracker).
+
 ## Low cost gaming eye trackers
 * [Tobii Eye Tracker 4C](https://tobiigaming.com/eye-tracker-4c/) - currently available
 * [Tobii EyeX](https://tobiigaming.com/product/tobii-eyex/) - legacy model which came before the Tobii EyeTracker 4C. This is no longer for sale
