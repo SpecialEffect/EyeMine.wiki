@@ -17,5 +17,3 @@ If your Windows Control app doesn't launch this, but rather shows a grey toolbar
 [screenshot showing mouse emulation setting](https://github.com/SpecialEffect/EyeMine/wiki/images/tobii/GazeInteractionWinControlType.PNG).
 
 Make sure you tell Minecraft that you are using Mouse emulation, by going to Mods -> Eye Gaze -> Config -> Basic options, and setting **Enable mouse emulation compatibility mode = true**. For more information, see [Set up Minecraft to use mouse emulation](Set-up-Minecraft-to-use-mouse-emulation)
-
-See [a video of setting Minecraft's mouse emulation compatibility mode](https://www.useloom.com/share/a3b10761af4e491aa4bcd15565cb23b4).
