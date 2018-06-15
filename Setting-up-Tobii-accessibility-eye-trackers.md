@@ -1,28 +1,19 @@
-Many of the more recent Tobii accessibility eye trackers such as the Tobii REX, Tobii PCEye Go, Tobii PcEye Mini, Tobii X2-30, Tobii X2-60 are supported by EyeMine using the EyeX engine. The PCEyeGo requires a minimum firmware version, see the bottom of this page for more information. 
+If you're using a Tobii Dynavox eye tracker (e.g. PCEye Go, PCEye Mini, PCEye Explore, PCEye Plus, EyeMobile, EyeMobile Mini, EyeMobile Plus, ...), you should already have a *Windows Control* application. There are two versions of this; it's important to know which you are using as it will dictate whether you can use your eye tracker directly in EyeMine or whether you need to use mouse emulation.
 
-If you want to use an older Tobii PCEye (i.e. not the PCEyeGo) then you will have to use windows control to do mouse emulation, following the instructions at [Using Tobii eye trackers with Windows control](Using-Tobii-eye-trackers-with-Windows-control). Your gameplay will be slightly more limited  in advanced features compared to the officially supported eye trackers, but as a beginner you won't miss out.
+## New Windows Control 2 app
+<img align="left" width="100" src="https://github.com/SpecialEffect/EyeMine/wiki/images/tobii/WinControlNewIcon.PNG">
 
-> **## Warning for PCEyeGo users 04/05/2018**: We have had reports that the PCEyeGo is not working with the latest Tobii software as detailed below. We are looking into this. For now we recommend you use mouse emulation instead, as described at [Using Tobii eye trackers with Windows control](Using-Tobii-eye-trackers-with-Windows-control). 
+The latest Tobii Windows Control app gives you direct access to EyeMine. You just need to tell EyeMine what eye tracker to listen out for. 
 
-## Install the EyeX software
-Download and install the latest software from the Tobii website: [Tobii downloads](https://tobiigaming.com/getstarted/). This was previously called the "EyeX engine" and is now branded "Tobii Eyetracking Core software". You will need to launch/turn on the "Tobii Eye Tracking" app (previously called "EyeX") each time you want to play EyeMine. 
+Right click on EyeMine, click Settings and select the "Pointing & Selecting" tab.
+Change the "Source" (under "Pointing") to Tobii Dynavox eye tracker. Click "OK" to save your changes. EyeMine will need to restart to apply your changes.
 
-Follow the instructions to setup your display and calibrate the eye tracker for the user.
+## Older Windows Control/Gaze Interaction app
+<img align="left" width="100" src="https://github.com/SpecialEffect/EyeMine/wiki/images/tobii/WinCtrlOldIcon.PNG">
 
-## Turn off Windows control
-We are using the EyeX engine to talk directly to EyeMine. It's important that Tobii Windows Control is **not** also controlling your mouse, otherwise this will interfere with EyeMine. When you want to play EyeMine, turn the EyeX engine on and Windows control off. 
+The earlier Tobii Windows Control app is not directly compatible with EyeMine, but can be used to control the cursor for mouse control. You can see what it looks like on this [video showing Windows Control to control EyeMine](https://www.useloom.com/share/d521d8d99e3449049e1bce19c4d37db7). Make sure Windows Control is only moving the cursor and not performing any clicks on dwell. 
 
-## Set up EyeMine
-* The first time you use your eye tracker with EyeMine you will need to tell EyeMine which device to use. Open EyeMine Settings (by right clicking on EyeMine and clicking "Settings") and select the "Pointing & Selecting" tab.
-* Change the "Source" (under "Pointing") to the name of your tracking device (or 'EyeX' if your specific camera isn't listed). 
-* Click "OK" to save your changes. EyeMine may need to restart, but your changes will be saved.
-* When EyeMine starts up again it will be listening to your eye tracker so try looking around rather than using the mouse cursor to make key selections.
+If your Windows Control app doesn't launch this, but rather shows a grey toolbar for gaze selection at the side of the screen, you will need to change to mouse emulation in the Gaze Interaction settings. Launch the Gaze Interaction Settings app and under Windows Control, select "Mouse Emulation" as shown in this 
+[screenshot showing mouse emulation setting](https://github.com/SpecialEffect/EyeMine/wiki/images/tobii/GazeInteractionWinControlType.PNG).
 
-## PCEyeGo firmware requirements
-The PCEyeGo requires a minimum firmware of version 1.1.5 or later in order to work with the EyeX engine (and hence EyeMine)
-
-To check your firmware version, open **Gaze Interaction Settings** and go to System Information. It should list the Eye tracker firmware version. If this is less than 1.1.5, you may be able to upgrade by clicking the "Upgrade" button. If the button is not enabled, run the **PCEyeGo Update Notifier**. If you still can't upgrade, email support@tobii.com, or check out the forum discussions below:
-
-1. http://developer.tobii.com/community/forums/topic/is-eyex-controller-same-as-tobii-pceye-go/
-2. http://developer.tobii.com/community/forums/topic/tobii-gaze-sdk-with-pceye-go/
-3. http://developer.tobii.com/community/forums/topic/eye-x-with-tobii-pceye-go/
+Make sure you tell Minecraft that you are using Mouse emulation, by going to Mods -> Eye Gaze -> Config -> Basic options, and setting **Enable mouse emulation compatibility mode = true**. 
