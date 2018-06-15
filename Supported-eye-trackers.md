@@ -23,7 +23,7 @@ EyeMine should work with any laptop that contains an EyeX-based eye tracker, suc
 ## Other eye trackers
 If your eye tracker can control the mouse (move the cursor to where you are looking), it should be compatible with EyeMine in mouse emulation mode³.
 
-If you are unsure of whether your eyetracker is supported, you can try it out with EyeMine before buying a Minecraft account. If you can select keys in EyeMine, you will be able to play Minecraft. 
+If you are unsure of whether your eyetracker is supported, you can try it out with EyeMine before buying a Minecraft account. Minecraft can be played in demo mode for a limited period while you are testing.
 
 <br/>
 
