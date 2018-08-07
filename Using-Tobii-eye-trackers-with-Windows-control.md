@@ -1,4 +1,4 @@
-*Some* Tobii accessibility eye trackers are fully supported to be used directly in EyeMine. If you are using the advanced keyboards in EyeMine, you will have the best experience if you set this up properly: [[Setting up Tobii accessibility eye trackers/Setting-up-Tobii-accessibility-eye-trackers]]. If you are a beginner/intermediate player, or your Tobii eye tracker isn't working with EyeMine, you can use the Tobii _Windows Control_ application to interact with EyeMine using mouse control. 
+*Some* Tobii accessibility eye trackers are fully supported to be used directly in EyeMine. If you are using the advanced keyboards in EyeMine, you will have the best experience if you set this up properly: [[Setting up Tobii accessibility eye trackers]]. If you are a beginner/intermediate player, or your Tobii eye tracker isn't working with EyeMine, you can use the Tobii _Windows Control_ application to interact with EyeMine using mouse control. 
 
 If in doubt, use these instructions for Tobii eye trackers!
 
