@@ -8,7 +8,7 @@ If you try EyeMine on an assistive device, please let us know how you get on! [e
 Unfortunately the graphics card in the Tobii i12 is not modern enough to support Minecraft. 
 
 ### Tobii i12+ 
-We've had success running EyeMine on the Tobii i12+ using Windows control, as detailed at [Using Tobii eye trackers with Windows control](Using-Tobii-eye-trackers-with-Windows-control).
+We've had success running EyeMine on the Tobii i12+ using Windows control, as detailed at [Setting up Tobii accessibility eye trackers](Setting-up-Tobii-accessibility-eye-trackers).
 
 ### GridPad range
 We've run EyeMine on several GridPads using a MyGaze camera and set up as described at [Setting up MyGaze eye trackers](Setting-up-MyGaze-eye-trackers). 
