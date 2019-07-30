@@ -11,6 +11,7 @@ Details of how to set up your eye tracker are at [Setting up your eyetracker](Se
 ## Assistive eye trackers
 * [MyGaze](http://www.mygaze.com/products/mygaze-n/)
 * [Tobii PC Eye Mini](https://www.tobiidynavox.com/en-GB/devices/Eye-Gaze-Devices/PCEye-Mini/)
+* [Tobii PC Eye Plus](https://www.tobiidynavox.com/en-GB/devices/Eye-Gaze-Devices/pceye-plus/)
 * [Tobii PCEye Go](http://www.tobiiati-webshop.com/products/tobii-pceye-go)
 * [Tobii REX](http://www.tobii.com/en/eye-experience/buy/buy-rex/)
 * [Tobii X2-30](http://www.tobii.com/en/eye-tracking-research/global/products/hardware/tobii-x2-30-eye-tracker/)
