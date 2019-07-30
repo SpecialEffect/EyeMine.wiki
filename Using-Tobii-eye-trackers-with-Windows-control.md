@@ -19,6 +19,6 @@ When you first install EyeMine it should default to using mouse control. If it's
 </p>
 
 # Use Windows Control for mouse emulation
-Make sure the Tobii Windows Control app is active. Set it to move the cursor, without any mouse click actions. Now you can start playing Minecraft with the EyeMine keyboard. Don't worry if the cursor is a bit wobbly or distracting - once you are playing Minecraft and using EyeMine the cursor will not be visible. 
+Make sure the Tobii Windows Control app is active. Set it to move the cursor, without any mouse click actions, as shown in this [video showing Windows Control to control EyeMine](https://www.useloom.com/share/d521d8d99e3449049e1bce19c4d37db7). Now you can start playing Minecraft with the EyeMine keyboard. Don't worry if the cursor is a bit wobbly or distracting - once you are playing Minecraft and using EyeMine the cursor will not be visible. 
 
 
