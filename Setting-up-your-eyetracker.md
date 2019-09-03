@@ -16,3 +16,6 @@ For the SMI MyGaze eye tracker see [Setting up MyGaze eye trackers](Setting-up-M
 
 ## Other eye trackers
 Any other eye tracker that can be used to control the mouse cursor, will be compatible with EyeMine. For example, the Alea Intelligaze and the EyeTech TM5 will work like this. The general setup is described in [Setting up eyetrackers with mouse emulation](Setting-up-eyetrackers-with-mouse-emulation).
+
+## Other input devices
+You can use EyeMine with any input device that controls the mouse cursor - for instance a joystick or head mouse. Since EyeMine is primarily designed with eye control in mind, some things might not work quite as well as intended - for instance, you can't move your head as quickly as you move your eyes, so might find your character looking at the ground whenever you look at the EyeMine keyboard. However, we've had several reports of users playing EyeMine with a head mouse without any trouble, so please give it a try! 
