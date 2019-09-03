@@ -19,7 +19,7 @@ Building can be tricky for a new user. To begin with, you may want the eye-gaze 
   * Place block using right click
   * Mine single block with left click
 
-## Multiplayer over a network
+## Multiplayer over a local network
 
 You can play EyeMine with a friend, if you are both on the same network (e.g. your home wifi).
 
@@ -41,5 +41,11 @@ On the other computer:
   * If nothing appears in the list, you will need to debug your network. Check out some suggestions here: [How to troubleshoot Minecraft LAN game problems](https://www.howtogeek.com/242375/how-to-troubleshoot-minecraft-lan-game-problems/)
 3. You should now both appear in the same world
 
-## Minecraft Realms
-Unfortunately EyeMine is not currently compatible with Minecraft Realms.
+## Online servers
+If you are a serious Minecrafter, you may at some point want to join an online server that someone else has set up. (we recommend parental guidance here, as you will be interacting with strangers over the internet - please take appropriate precautions).
+
+Joining online servers with EyeMine is possible if:
+1) the server is running Minecraft Java Edition v1.11.2
+2) the server allows you to run mods (sometimes mods can be used for cheating, so servers might disallow them completely)
+
+Unfortunately EyeMine is **not compatible** with Minecraft Realms, since these do not use the Java Edition.
