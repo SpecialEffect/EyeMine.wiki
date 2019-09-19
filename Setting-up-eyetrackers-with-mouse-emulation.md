@@ -9,7 +9,15 @@ This step will depend on your eye tracker. You need to use the software provided
 ## Setting up EyeMine
 Since you're using mouse emulation, you need EyeMine to use Mouse Input instead of an eyetracker. This is the default when it's first installed. If you've changed it, you can change it back by right clicking on EyeMine and opening the Settings. Go to the " On the "Pointing & Selecting" tab, under "Source" select "Mouse position". EyeMine will restart when you save your settings. 
 
+<p align="center">
+  <img src='https://github.com/SpecialEffect/EyeMine/wiki/images/change_input_source.gif'/>
+</p>
+
 ## Setting up Minecraft
 You need to tell Minecraft that you're using mouse emulation instead of an eye tracker. To do this, go to the Minecraft menu and select "Mods" -> "EyeGaze" -> "Config" -> "Basic options" and turn on **Mouse emulation compatibility mode**. Note that if you want to use a fully-supported eye tracker later you will need to turn this off again. 
 
 > NOTE: Occasionally the Mod list in Minecraft does not allow you to click on "Eye Gaze". If this happens, restart Minecraft and try again!
+
+<p align="center">
+  <img src='https://github.com/SpecialEffect/EyeMine/wiki/images/mod-options-mouse-em.gif'/>
+</p>
