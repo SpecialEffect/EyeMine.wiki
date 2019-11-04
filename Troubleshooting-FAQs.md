@@ -49,7 +49,7 @@ The main limitation is that currently EyeMine supports Minecraft Java Edition v1
 
 If you are an expert eye gaze user who is confident with direct pointer control, then you should be able to do everything in Minecraft that anyone else can, but you might not be as fast and some things might take longer. If you're an expert user and you find anything you *can't* do, please let us know and we'll try to help!
 
-Most of our users prefer to only play in Creative Mode, since responding quickly to monsters is difficult. But don't let that stop you if you want a challenge! We have users who play in Survival mode, and we'll love to here from more survivalists!
+Most of our users prefer to only play in Creative Mode, since responding quickly to monsters is difficult. But don't let that stop you if you want a challenge! We have users who play in Survival mode, and we'll love to hear from more survivalists!
 
 ### Having problems that aren't answered here?
 Please email [eyemine@specialeffect.org.uk](mailto:eyemine@specialeffect.org.uk) and include details of:
