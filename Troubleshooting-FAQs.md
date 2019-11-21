@@ -16,6 +16,9 @@ If you are spinning round a little too fast (or too slowly) in Minecraft while u
 
 If you are walking too fast (or too slowly) you can decrease/increase the walking speed with down/up arrow keys on a physical keyboard.
 
+### I'm not moving at all!
+Check that you haven't accidentally turned your mouse sensitivity down too low. Press the left/right arrow keys on a physical keyboard to adjust. You'll want a number between around -6% and 10%.
+
 ### When I look at Minecraft, it exits the game and enters the Minecraft menu. 
 If you are using your eye tracker to control your mouse using your eye tracker's software (for instance EyeMousePlay with MyGaze) then make sure it is not configured to click on dwell. You need to only control the mouse cursor position, with no click actions. 
 
