@@ -1,3 +1,7 @@
+### When I try to run Minecraft I get an error "Failed to download file" 
+
+This is a known Minecraft bug, see <a href="https://github.com/SpecialEffect/EyeMine/wiki/Error:-%22Failed-to-download-file%22">Instructions for Error: "Failed to download file"</a> for how to fix this.
+
 ### When I try to install or run EyeMine I see a Smart Screen warning saying that EyeMine is an unrecognised and potentially dangerous application.
 
 Due to the fact that EyeMine is a new application Windows will warn people installing it that it may not be trustworthy. Don't worry - it doesn't mean that the installer you are using has been compromised. Click "MORE INFO" and then "RUN ANYWAY" and the installation/run will continue normally. 
