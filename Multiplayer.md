@@ -45,7 +45,7 @@ On the other computer:
 If you are a serious Minecrafter, you may at some point want to join an online server that someone else has set up. (we recommend parental guidance here, as you will be interacting with strangers over the internet - please take appropriate precautions).
 
 Joining online servers with EyeMine is possible if:
-1) the server is running Minecraft Java Edition v1.11.2
+1) the server supports Minecraft Java Edition v1.11.2
 2) the server allows you to run mods (sometimes mods can be used for cheating, so servers might disallow them completely)
 
 Unfortunately EyeMine is **not compatible** with Minecraft Realms, since these do not use the Java Edition.
