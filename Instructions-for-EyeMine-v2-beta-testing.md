@@ -38,6 +38,7 @@ Note that you are now playing in a _copy_ of the world, so if you're playing in 
 - The first time you create a new world, you might not automatically get items in your inventory
 - The first time you start in an existing world, you might not be able to place items straight away. If you find the blocks are disappearing as soon as they've been placed, select a new block (e.g. look at the grass and "Pick item"), place this, and then go back to your original blocks. You may alternatively just need to wait a few minutes for everything to load.
 - When you create a new world, it will _not_ yet use default EyeMine settings (no daylight cycle etc). If you want to turn these things on/off yourself, see: https://github.com/SpecialEffect/EyeMine/wiki/Game-settings.
+- If minecraft is running more slowly with the new version, you may need to turn some graphics settings down. The previous version of EyeMine changed your default settings to be more friendly for a low-power PC, but EyeMineV2 does not yet do this. In Minecraft, go to Options -> Video Settings, and try turning some things off / down. 
 
 # Dwell building
 This is a new feature, currently available under "Toggle Use". If you're holding a block item, it will automatically use dwell building. You can change the dwell time and visualisation in the mod options (Mods -> EyeMine -> Config). If you're holding a non-block item, it will just hold down 'use', as before. In the final version we'll probably make "Dwell Build" a totally separate button. 
