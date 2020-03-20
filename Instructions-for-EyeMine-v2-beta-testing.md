@@ -34,6 +34,7 @@ Now launch Minecraft with the "EyeMineV2" profile. Select your world. You will g
 Note that you are now playing in a _copy_ of the world, so if you're playing in v1.11.2 and v1.14.4 you'll be playing in two different versions of the world.
 
 # Known issues
+- If you're using an old computer with a graphics card that doesn't support VBOs, it's possible Minecraft v1.14.4 won't work. In this case, it will crash when you launch Minecraft. You might be able to fix this by updating your graphics driver. If not, there is sadly no other workaround.
 - The first time you create a new world, you might not automatically get items in your inventory
 - The first time you start in an existing world, you might not be able to place items straight away. If you find the blocks are disappearing as soon as they've been placed, select a new block (e.g. look at the grass and "Pick item"), place this, and then go back to your original blocks. You may alternatively just need to wait a few minutes for everything to load.
 - When you create a new world, it will _not_ yet use default EyeMine settings (no daylight cycle etc). If you want to turn these things on/off yourself, see: https://github.com/SpecialEffect/EyeMine/wiki/Game-settings.
