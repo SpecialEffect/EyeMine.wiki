@@ -16,6 +16,11 @@ This will install EyeMineV2 alongside your existing version of EyeMine, so you c
 
 The first time you play, you may find you need to re-tune your walking speed and looking speed. As with the original version of EyeMine, you can use the arrow keys on a physical keyboard to increase/decrease walking and looking speeds. Walking speed is also accessible in the Mod Options (Mods -> EyeMine -> Config). 
 
+# Using mouse emulation
+If you're using mouse emulation to control EyeMine, you'll need to:
+1) Change the input for the EyeMine keyboard - Right click on the keyboard and open the Settings. On the "Pointing & Selecting" tab, under "Source" select "Mouse position". EyeMine will restart when you save your settings.
+2) In Minecraft, go Mods -> EyeMine -> Config -> Basic options and set `usingMouseEmulation = true`. Hit Done to go back to the main menu. **Close Minecraft and launch it again.** (this should not be necessary when everything is working 100%, but currently it probably is :))
+
 # Worlds to play in
 The installer comes with a single "Starter World" in Creative mode. This should not have a daylight cycle or weather (as per how EyeMine usually works by default, for beginners). If you create a new world, EyeMine *will not yet* set these settings for you. If you want to turn these things on/off yourself, see: https://github.com/SpecialEffect/EyeMine/wiki/Game-settings.
 
@@ -34,7 +39,8 @@ Now launch Minecraft with the "EyeMineV2" profile. Select your world. You will g
 Note that you are now playing in a _copy_ of the world, so if you're playing in v1.11.2 and v1.14.4 you'll be playing in two different versions of the world.
 
 # Known issues
-- If you're using an old computer with a graphics card that doesn't support VBOs, it's possible Minecraft v1.14.4 won't work. In this case, it will crash when you launch Minecraft. You might be able to fix this by updating your graphics driver. If not, there is sadly no other workaround.
+- If you're using an old computer with a graphics card that doesn't support VBOs, it's possible Minecraft v1.14.4 won't work (with or without EyeMine). In this case, it will crash when you launch Minecraft. You might be able to fix this by updating your graphics driver. If not, there is sadly no other workaround.
+- Previous/next tab in the inventory gets stuck where there's a gap between tabs. As a temporary workaround, you can always travel the long way round (e.g. if 'prev tab' isn't working, use 'next tab' until you get where you want). 
 - The first time you create a new world, you might not automatically get items in your inventory
 - The first time you start in an existing world, you might not be able to place items straight away. If you find the blocks are disappearing as soon as they've been placed, select a new block (e.g. look at the grass and "Pick item"), place this, and then go back to your original blocks. You may alternatively just need to wait a few minutes for everything to load.
 - When you create a new world, it will _not_ yet use default EyeMine settings (no daylight cycle etc). If you want to turn these things on/off yourself, see: https://github.com/SpecialEffect/EyeMine/wiki/Game-settings.
