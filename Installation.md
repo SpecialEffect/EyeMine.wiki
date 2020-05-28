@@ -6,19 +6,6 @@ If you have already installed an earlier version of EyeMine, you can skip the **
 
 For reference, you can watch a video of [the whole installation process](https://www.youtube.com/watch?v=EaIJhqfZn0A) or see links below for individual parts of the process.
 
-
-***
-<table>
-  <tr>
-    <td width=75><img src="https://publicdomainvectors.org/photos/warning.png" alt="warning icon" width="50" height="50" /></td>
-    <td>Update <b>December 2019</b>: The latest version of the Minecraft launcher currently has a bug that prevents Minecraft from running. If you have recently installed EyeMine and get an error launching Minecraft, see <a href="https://github.com/SpecialEffect/EyeMine/wiki/Error:-%22Failed-to-download-file%22">Instructions for Error: "Failed to download file"</a>
-</td>
-  </tr>  
-</table>  
-
-***
- 
-
 # Minecraft
 Install **Minecraft:Java Edition** from the [Minecraft download page](https://minecraft.net/en-us/download/). You will also need to create an account, if you don't already have one. After creating a free account you will be able to try Minecraft completely free for a limited period. Once you're happy that EyeMine is working for you, you will need to buy a proper Minecraft account, which is less than £20. Make sure you buy Minecraft - Java Edition for PC and Mac.
 
