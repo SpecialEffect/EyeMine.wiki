@@ -77,4 +77,6 @@ This key uses "ctrl", "w" and "space" to take a run up before jumping:
 
 Once you've made changes in an XML file, you need to save the file *and* allow EyeMine to reload the file. To get the keyboard reloading, you'll need to go to a different keyboard and then return. For instance, go "Back" and then load the keyboard again. 
 
-For advanced documentation, see [Creating-and-Using-Dynamic-Keyboards](https://github.com/OptiKey/OptiKey/wiki/Creating-and-Using-Dynamic-Keyboards) on the Optikey wiki
+For advanced documentation, see [Creating-and-Using-Dynamic-Keyboards](https://github.com/OptiKey/OptiKey/wiki/Creating-and-Using-Dynamic-Keyboards) on the Optikey wiki. 
+
+Feel free to email eyemine@specialeffect.org.uk to get assistance with any keyboards / keys you're attempting to build. 
