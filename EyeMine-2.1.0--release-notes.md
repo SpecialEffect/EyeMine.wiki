@@ -16,7 +16,7 @@ EyeMine can now be repositioned and resized freely, in one of two ways
   - When Floating, EyeMine will sit on top of everything else (including Minecraft). You can change the floating position to put it anywhere on your screen. If you're using this, you may want to turn down the Opacity (in the "LOOK" section) so that the keyboard is semi see-through. 
 
 ### Via mouse control
-(You may need someone to help with this as it requires lots of mouse control
+(You may need someone to help with this as it requires lots of mouse control)
 - If EyeMine is docked, you can resize the height by clicking and dragging one of the edges of the keyboard.
 - If EyeMine is floating (change in Settings as above) you can move by clicking and dragging on the EyeMine keyboard, or by dragging one of the edges to resize. 
 
@@ -29,8 +29,8 @@ You can now more easily edit keyboards and/or create your own, if you're confide
 - EyeMine will now load keyboards from your personal copy, and you can go into this folder and make changes!
 
 ### Tips for getting started
-- The first thing you may want to try is re-arranging keys on existing keyboards. Just move the "DynamicKey" chunks into a different order in the file
-- You may want to replace a key with a different key from another file. In this case just copy and replace the "DynamicKey" chunks. Watch out you don't accidentally put too many keys on a keyboard!
+- The first thing you may want to try is re-arranging keys on existing keyboards. Just move the `DynamicKey` chunks into a different order in the file
+- You may want to replace a key with a different key from another file. In this case just copy and replace the `DynamicKey` chunks. Watch out you don't accidentally put too many keys on a keyboard!
 
 ### Changing what a key does
 - If you want a simple key press (pressing and releasing a key to trigger an action) you can just use 
@@ -72,7 +72,7 @@ This key uses "ctrl", "w" and "space" to take a run up before jumping:
       <KeyUp>Space</KeyUp>   
       <KeyUp>w</KeyUp> 
       <KeyUp>LeftCtrl</KeyUp>   
-    </DynamicKey>
+</DynamicKey>
 ```
 
 Once you've made changes in an XML file, you need to save the file *and* allow EyeMine to reload the file. To get the keyboard reloading, you'll need to go to a different keyboard and then return. For instance, go "Back" and then load the keyboard again. 
