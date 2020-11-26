@@ -3,10 +3,11 @@ EyeMine works directly with several different eye trackers, and can be made comp
 Details of how to set up your eye tracker are at [Setting up your eyetracker](Setting-up-your-eyetracker).
 
 ## Low cost gaming eye trackers
-* [Tobii Eye Tracker 4C](https://tobiigaming.com/eye-tracker-4c/) - currently available
-* [Tobii EyeX](https://tobiigaming.com/product/tobii-eyex/) - legacy model which came before the Tobii EyeTracker 4C. This is no longer for sale
-* [Steelseries Sentry](http://developer.tobii.com/introducing-steelseries-sentry-eye-tracker/) - this is no longer for sale
-* [The EyeTribe](http://theeyetribe.com/theeyetribe.com/about/index.html) - this is no longer for sale 
+* [Tobii Eye Tracker 5](https://gaming.tobii.com/product/eye-tracker-5/) - currently available
+* Tobii Eye Tracker 4c - older model of the eye tracker 5. This is no longer for sale.
+* Tobii EyeX - legacy model which came before the Tobii EyeTracker 4C. This is no longer for sale
+* [Steelseries Sentry](http://developer.tobii.com/introducing-steelseries-sentry-eye-tracker/) - This is no longer for sale
+* [The EyeTribe](http://theeyetribe.com/theeyetribe.com/about/index.html) - This is no longer for sale 
 
 ## Assistive eye trackers
 * [MyGaze](http://www.mygaze.com/products/mygaze-n/)
