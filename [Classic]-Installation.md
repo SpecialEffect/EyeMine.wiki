@@ -1,3 +1,11 @@
+***
+
+This page relates to the older EyeMine classic edition. If you're installing the latest version, please see [Installation](Installation) instead.
+
+***
+
+FIXME: some links need updating here - including where to download, how to use demo, mojang vs MS account etc..
+
 There are a few different elements that need to be installed before you can get up and running with eye-controlled Minecraft. Install the following programs in the order described.
 
 Note that you require an internet connection for several parts of this installation process.
