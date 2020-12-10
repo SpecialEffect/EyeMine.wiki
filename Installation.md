@@ -1,0 +1,47 @@
+
+There are a few different elements that need to be installed before you can get up and running with eye-controlled Minecraft. Install the following programs in the order described.
+
+Note that you require an internet connection for several parts of this installation process.
+
+If you have already installed an earlier version of EyeMine, you can skip the **Minecraft** and **Minecraft Forge** steps and only update the Eye Gaze mod and EyeMine.
+
+# Minecraft
+
+You will first need to install **Minecraft Java Edition**. The simplest way to get started is to just buy the game at https://www.minecraft.net/en-us/store/minecraft-java-edition using a Microsoft account, but you may prefer to try out a demo first - see [Getting a Minecraft account](Getting-a-Minecraft-account) for more information.
+
+## Installation notes
+- Download and run the installer
+- If the installer asked you to install Java, restart your computer after installation has finished and then continue the instructions.
+- Wait until all parts have finished running, and you are presented with a login screen to the Minecraft Launcher. 
+- Close the Minecraft Launcher before continuing
+
+# EyeMine installer
+Download the latest installer: 
+FIXME: link
+
+Unzip the downloaded file by right clicking on it and selecting "Extract all". 
+
+You will need the files in the resulting [FIXME] folder for the following steps.
+
+# Minecraft Forge
+EyeMine uses a custom mod to make changes to Minecraft. For this to work, you need to install Minecraft Forge, v1.11.2, which we include in the EyeMine-v1.0.18 folder.
+
+## Installation notes
+- Open the unzipped EyeMine-v1.0.18 folder 
+- Run _1__install_forge.bat_
+- Select "Install client" and "OK"
+- If the installer prompts you to install the Java Runtime, follow the link and install before running the forge installer again.
+
+# EyeMine installation
+This will install the EyeGaze mod, set some defaults for Minecraft and install some sample worlds for you to get playing with. If you are already an advanced minecraft user, see [Advanced Minecraft Installation](Advanced-Minecraft-Installation) for a more custom installation. 
+
+# EyeMine
+Finally, you need to install EyeMine itself, which includes eye gaze keyboards, Minecraft mods, some defaults for Minecraft and some sample worlds for you to get playing with. 
+
+## Installation notes
+- Open the unzipped EyeMine-v1.0.18 folder 
+- Run the installer, 2__EyeMineInstaller.exe
+
+# Get playing!
+Now that everything is installed, head over to [Get started playing](Get-started-playing) to guide you through your first time playing.
+
