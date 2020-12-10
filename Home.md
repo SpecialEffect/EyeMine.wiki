@@ -1,6 +1,6 @@
 Welcome to the EyeMine wiki!
 
-EyeMine is a project that allows you to play Minecraft using only eye control. It involves an assistive keyboard (EyeMine) as well as a custom mod that makes makes a few small changes behind the scenes to make Minecraft more accessible.
+EyeMine is a project that allows you to play Minecraft using only eye control. It involves an assistive keyboard (EyeMine) as well as a custom mod that makes makes some changes behind the scenes to make Minecraft more accessible.
 
 EyeMine is developed by [SpecialEffect](http://www.specialeffect.org.uk/), a UK based charity which uses video games and technology to enhance the quality of life of people with disabilities. The project is entirely open-source and free to use for anyone with a Minecraft account. 
 
@@ -29,4 +29,4 @@ For more information, see [Different interaction levels](Different-interaction-l
 - Your computer must have the minimum spec for Minecraft: [Minecraft requirements](https://help.mojang.com/customer/en/portal/articles/325948-minecraft-system-requirements) 
 - You need one of the eye-trackers listed here: [Supported eye-trackers](Supported-eye-trackers)
   - Check the requirements of the eyetracker you want to use and make sure your PC meets the spec.
-- Finally, you will need a Minecraft account, which can be purchased at the [Minecraft homepage](https://minecraft.net/en-us/) or from your favourite game retailer.
+- Finally, you will need to buy a copy of Minecraft Java Edition or sign up for an account with a free trial - see [Getting-a-Minecraft-account](Getting-a-Minecraft-account)
