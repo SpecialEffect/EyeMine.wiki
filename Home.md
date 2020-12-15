@@ -29,4 +29,4 @@ For more information, see [Different interaction levels](Different-interaction-l
 - Your computer must have the minimum spec for Minecraft: [Minecraft requirements](https://help.mojang.com/customer/en/portal/articles/325948-minecraft-system-requirements) 
 - You need one of the eye-trackers listed here: [Supported eye-trackers](Supported-eye-trackers)
   - Check the requirements of the eyetracker you want to use and make sure your PC meets the spec.
-- Finally, you will need to buy a copy of Minecraft Java Edition or sign up for an account with a free trial - see [Getting-a-Minecraft-account](Getting-a-Minecraft-account)
+- Finally, you will need to buy a copy of Minecraft Java Edition or sign up for an account with a free trial - see [Getting a Minecraft account](Getting-a-Minecraft-account)
