@@ -9,6 +9,8 @@ If you have already installed an earlier version of EyeMine, you can skip the **
 
 You will first need to install **Minecraft Java Edition**. The simplest way to get started is to just buy the game at https://www.minecraft.net/en-us/store/minecraft-java-edition using a Microsoft account, but you may prefer to try out a demo first - see [Getting a Minecraft account](Getting-a-Minecraft-account) for more information.
 
+You should run the **Minecraft Launcher** once before continuing with the rest of the EyeMine installation
+
 ## Installation notes
 - Download and run the installer
 - If the installer asked you to install Java, restart your computer after installation has finished and then continue the instructions.
