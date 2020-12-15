@@ -26,10 +26,10 @@ Unzip the downloaded file by right clicking on it and selecting "Extract all".
 You will need the files in the resulting [FIXME] folder for the following steps.
 
 # Minecraft Forge
-EyeMine uses a custom mod to make changes to Minecraft. For this to work, you need to install Minecraft Forge, v1.14.4, which we include in the EyeMine-v1.0.18 folder.
+EyeMine uses a custom mod to make changes to Minecraft. For this to work, you need to install Minecraft Forge, v1.14.4, which we include in the [FIXME] folder.
 
 ## Installation notes
-- Open the unzipped EyeMine-v1.0.18 folder 
+- Open the unzipped [FIXME] folder 
 - Run _1__install_forge.bat_
 - Select "Install client" and "OK"
 - If the installer prompts you to install the Java Runtime, follow the link and install before running the forge installer again.
