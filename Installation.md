@@ -17,7 +17,7 @@ You should run the **Minecraft Launcher** once before continuing with the rest o
 - Wait until all parts have finished running, and you are presented with a login screen to the Minecraft Launcher. 
 - Close the Minecraft Launcher before continuing
 
-# EyeMine installer
+# Download EyeMine 
 Download the latest installer: 
 FIXME: link
 
