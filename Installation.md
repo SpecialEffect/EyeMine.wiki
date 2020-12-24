@@ -3,7 +3,7 @@ There are a few different elements that need to be installed before you can get 
 
 Note that you require an internet connection for several parts of this installation process.
 
-If you have already installed an earlier version of EyeMine, you can skip the **Minecraft** and **Minecraft Forge** steps and only update the Eye Gaze mod and EyeMine.
+If you have already installed an earlier version of EyeMine, you can skip the **Minecraft** and **Minecraft Forge** steps and only update EyeMine via the provided installer.
 
 # Minecraft
 
@@ -41,7 +41,7 @@ This will install the EyeGaze mod, set some defaults for Minecraft and install s
 Finally, you need to install EyeMine itself, which includes eye gaze keyboards, Minecraft mods, some defaults for Minecraft and some sample worlds for you to get playing with. 
 
 ## Installation notes
-- Open the unzipped EyeMine-v1.0.18 folder 
+- Open the unzipped [FIXME] folder 
 - Run the installer, 2__EyeMineInstaller.exe
 
 # Get playing!
