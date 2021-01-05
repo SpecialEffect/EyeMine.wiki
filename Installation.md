@@ -21,17 +21,17 @@ You should run the **Minecraft Launcher** once before continuing with the rest o
 
 # Download EyeMine 
 Download the latest installer: 
-FIXME: link
+[EyeMine-v2.1.11.zip](https://github.com/SpecialEffect/EyeMine/releases/download/release%2Feyemine_2.1.11/EyeMine-v2.1.11.zip)
 
 Unzip the downloaded file by right clicking on it and selecting "Extract all". 
 
-You will need the files in the resulting [FIXME] folder for the following steps.
+You will need the files in the resulting *EyeMine-v2.1.11* folder for the following steps.
 
 # Minecraft Forge
-EyeMine uses a custom mod to make changes to Minecraft. For this to work, you need to install Minecraft Forge, v1.14.4, which we include in the [FIXME] folder.
+EyeMine uses a custom mod to make changes to Minecraft. For this to work, you need to install Minecraft Forge, v1.14.4, which we include in the *EyeMine-v2.1.11* folder.
 
 ## Installation notes
-- Open the unzipped [FIXME] folder 
+- Open the unzipped *EyeMine-v2.1.11* folder 
 - Run _1__install_forge.bat_
 - Select "Install client" and "OK"
 - If the installer prompts you to install the Java Runtime, follow the link and install before running the forge installer again.
@@ -43,7 +43,7 @@ This will install the EyeGaze mod, set some defaults for Minecraft and install s
 Finally, you need to install EyeMine itself, which includes eye gaze keyboards, Minecraft mods, some defaults for Minecraft and some sample worlds for you to get playing with. 
 
 ## Installation notes
-- Open the unzipped [FIXME] folder 
+- Open the unzipped *EyeMine-v2.1.11* folder 
 - Run the installer, 2__EyeMineInstaller.exe
 
 # Get playing!
