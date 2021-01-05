@@ -5,6 +5,8 @@ Note that you require an internet connection for several parts of this installat
 
 If you have already installed an earlier version of EyeMine, you can skip the **Minecraft** and **Minecraft Forge** steps and only update EyeMine via the provided installer.
 
+If you've previously installed the classic version of EyeMine, please be aware that EyeMineV2 will be installed _alongside_ EyeMine, to give you a chance to use both in parallel for testing, or if you have older Minecraft worlds / servers you wish to continue using. 
+
 # Minecraft
 
 You will first need to install **Minecraft Java Edition**. The simplest way to get started is to just buy the game at https://www.minecraft.net/en-us/store/minecraft-java-edition using a Microsoft account, but you may prefer to try out a demo first - see [Getting a Minecraft account](Getting-a-Minecraft-account) for more information.
