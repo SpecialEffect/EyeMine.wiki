@@ -34,4 +34,6 @@ By default there is a sound played to signal a key being selected in the keyboar
 If you want to customise your experience further, you might change the Startup keyboard under the "Visuals" tab. Here you can make a copy of the built-in keyboards for editing, or select an individual file. This is not optimised for ease of use and is intended for technical users. To find out more, see [Customising keyboards](Customising-keyboards)
 
 # Settings within Minecraft
-There are a variety of settings to tweak your game experience, which you can find from the main Minecraft menu by going to Mods, selecting "Eye Gaze" in the list, and selecting "Config". Some of the more common settings are described below. 
+There are a variety of settings to tweak your game experience, which you can find from the main Minecraft menu by going to Mods, selecting "EyeMine" in the list on the left, and selecting "Config". Some of the more common settings are described below. 
+
+![A screenshot showing the mod options screen](images/mod_options.PNG)
