@@ -7,6 +7,7 @@
 **User guides:**
 * [Installation](Installation)
 * [Get started playing](Get-started-playing)
+* [EyeMine settings](EyeMine-settings)
 * [Different interaction levels](Different-interaction-levels)
 * [Using switches](Using-switches)
 * [Building in Minecraft](Building)
