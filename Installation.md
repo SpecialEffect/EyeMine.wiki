@@ -37,7 +37,7 @@ EyeMine uses a custom mod to make changes to Minecraft. For this to work, you ne
 - If the installer prompts you to install the Java Runtime, follow the link and install before running the forge installer again.
 
 # EyeMine installation
-This will install the EyeGaze mod, set some defaults for Minecraft and install some sample worlds for you to get playing with. If you are already an advanced minecraft user, see [Advanced Minecraft Installation](Advanced-Minecraft-Installation) for a more custom installation. 
+This will install the EyeGaze mod, set some defaults for Minecraft and install some sample worlds for you to get playing with. If you are already an advanced minecraft user, you may prefer to check out [Advanced Minecraft Installation](Advanced-Minecraft-Installation) for a more custom installation. 
 
 # EyeMine
 Finally, you need to install EyeMine itself, which includes eye gaze keyboards, Minecraft mods, some defaults for Minecraft and some sample worlds for you to get playing with. 
