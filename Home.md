@@ -6,7 +6,7 @@ EyeMine is developed by [SpecialEffect](http://www.specialeffect.org.uk/), a UK 
 
 EyeMine is unofficial and not approved by Minecraft.
 
-[Download and install EyeMine](Installation)
+[Download and install EyeMine here](Installation)
 
 [![YouTube demo](https://github.com/SpecialEffect/EyeMine/wiki/images/promo.png)](https://www.youtube.com/watch?v=YgibEGdjt9Y&vq=hd1080 "EyeMine promo on youtube")
 
