@@ -5,7 +5,7 @@ Note that you require an internet connection for several parts of this installat
 
 If you have already installed an earlier version of EyeMineV2, you can skip the **Minecraft** and **Minecraft Forge** steps and only update EyeMineV2 via the provided installer.
 
-If you've previously installed the classic version of EyeMine, please be aware that EyeMineV2 will be installed _alongside_ EyeMine, to give you a chance to use both in parallel for testing, or if you have older Minecraft worlds / servers you wish to continue using. 
+If you've previously installed the classic version of EyeMine, please be aware that EyeMineV2 will be installed _alongside_ EyeMine, to give you a chance to use both in parallel for testing, or if you have older Minecraft worlds / servers you wish to continue using with the older version. You may also choose to upgrade your existing worlds to play with the new version.  
 
 # Minecraft
 
