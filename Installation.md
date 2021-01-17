@@ -22,7 +22,7 @@ You can watch a video of the full installation process at [(coming soon!)]()
 
 ## Minecraft
 
-You will first need to install **Minecraft Java Edition**. The simplest way to get started is to just buy the game at https://www.minecraft.net/en-us/store/minecraft-java-edition using a Microsoft account, but you may prefer to try out a demo first - see [Getting a Minecraft account](Getting-a-Minecraft-account) for more information.
+You will first need to install **Minecraft Java Edition**. The simplest way to get started is to just buy the game at https://www.minecraft.net/en-us/store/minecraft-java-edition using a Microsoft account, but you may prefer to try out a demo first - see [Getting a Minecraft account](Getting-a-Minecraft-account) for more information. If you already have an account or are trying a demo, you can download driectly at https://www.minecraft.net/en-us/download.
 
 You should run the **Minecraft Launcher** once before continuing with the rest of the EyeMine installation
 
