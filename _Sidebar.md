@@ -20,7 +20,6 @@
 * [Supported assistive PCs](Supported-assistive-PCs)
 
 **Advanced Minecraft setup:**
-* [Game settings](Game-settings)
 * [Graphics settings](Graphics-settings)
 * [Multiplayer](Multiplayer)
 * [Survival mode](Survival)
