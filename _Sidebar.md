@@ -22,7 +22,6 @@
 **Advanced Minecraft setup:**
 * [Graphics settings](Graphics-settings)
 * [Multiplayer](Multiplayer)
-* [Survival mode](Survival)
 
 **[License](License)**
 
