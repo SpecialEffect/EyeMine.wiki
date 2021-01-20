@@ -75,8 +75,6 @@ for vid in video_ids:
     #     (w - 70 - int(len(s) / 2) + 2, 10 + 36 + 5), s, font=fnt, fill=(255, 255, 255)
     # )
 
-    name = Image.open("resources/name.png")
-    img.paste(name, (20, 10 + 15), name)
     s = get_title(vid)
     draw.text((75, 10 + int((36 + 5) / 2)), s, font=fnt_b, fill=(255, 255, 255))
 
