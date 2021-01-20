@@ -1,8 +1,6 @@
-If you have already installed everything according to the [[Installation|Installation]] guide, and your eye tracker is working with EyeMine then you are ready to play Minecraft.
+If you have already installed everything according to the [[Installation|Installation]] guide, then you are ready to play Minecraft.
 
-[![YouTube demo](https://github.com/SpecialEffect/EyeMine/wiki/images/first_time_tobii.png)](https://www.youtube.com/watch?v=G2xEvNjTEE4&vq=hd1080 "Tobii demo video on Youtube")
-
-For a MyGaze flavoured version of the demo video, check out [MyGaze demo video](https://www.youtube.com/watch?v=7XFikOoCVz4&vq=hd1080) instead.
+[![YouTube demo](https://yt-embed.herokuapp.com/embed?v=wJ3onyJ6BBQ)](https://youtu.be/wJ3onyJ6BBQ&vq=hd1080 "Video of first time launch on Youtube")
 
 ## Launch EyeMine
 1. Open EyeMine by double-clicking the icon on your desktop. 
