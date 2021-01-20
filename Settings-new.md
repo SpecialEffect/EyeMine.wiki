@@ -1,9 +1,11 @@
 Jump straight to most commonly requested settings:
 
-* [Speed (walking, looking)](#speed--walking--looking-)
-* [Adjusting dwell times](#adjusting-dwell-times)
-
-
+  * [Speed (walking, looking)](#speed--walking--looking-)
+  * [Adjusting dwell times](#adjusting-dwell-times)
+  * [Eye tracker settings](#eye-tracker-settings)
+  * [Keyboard size and position](#keyboard-size-and-position)
+  * [Sound effects](#sound-effects)
+  * [Keyboards](#keyboards)
 
 # Settings within the EyeMine keyboard
 To open the advanced EyeMine settings, right click on the EyeMine keyboard and click "Settings". Here you can change how the keyboard looks, the sound effects, your eye tracker settings, the words in the chat/inventory keyboards, and more. 
@@ -71,7 +73,27 @@ Here you can change your eye tracker ("Source"), any smoothing applied, and how 
 
 </details>
 
-## Keyboard size/position 
+## Moving options
+There are a few options within Minecraft to adjust how your character moves in Minecraft. You may want to tweak these to optimise for easiest use or for quick reaction speed.
+
+<details>
+  <summary>[expand for more details]</summary>
+
+Open the mod config (Mods -> EyeMine -> Config) and then click "Moving options". Here you can change:
+
+* **slowdownOnCorners**: Whether or not to slow down when looking around or going round a corner. This makes it easier to maneouvre, but slower if you're trying to run away from a monster! You may want to turn this off for survival
+* **walkingSlowdownFilter**: this affects the amount of slowdown for corners. A smaller number means you'll travel faster
+* **moveWhenMouseStationary**: continue walking forward when the mouse is stationary? This is recommended to be turned off for eye gaze control, or turned on for joysticks. It prevents accidental movements when the eye tracker has lost tracking.
+* **slowdownOnAttack**: Whether to slow down when your crosshair is over an entity. This makes it easier to chase monsters.
+* **flyHeightManual**: how high to fly (up/down) in manual mode
+* **flyHeightAuto**: how high to fly in auto mode
+* **boatMaxTurnAtSpeed**:  The maximum angle (degrees) at which boat will still travel forwards while turning. Smaller = easier to control
+* **boatSlowdown**: the slowdown applied to forward motion of boats (lower is slower)
+* **allowLadderDescent**: whether to descend ladders by looking down while moving. This is an experimental feature and may cause problems getting on/off ladders.
+
+</details>
+
+## Keyboard size and position 
 
 The EyeMine keyboard can be resized with the mouse, or repositioned further in the Settings
 
@@ -83,6 +105,24 @@ By default the keyboard is "docked" along the bottom of the screen. To change th
 You might like to change the Dock position to "Top", or change the window state to "Floating" to place the keyboard over the top of Minecraft. If you choose the latter, you will probably want to change the opacity (in the Look section). 
 
 When docked, the keyboard can be resized by dragging the top/bottom of it with the mouse. When floating, the keyboard can be resized in any direction by grabbing the edges with the mouse, or repositioned by dragging the keyboard. This functionality can be turned off if you prefer by unticking "Enable resizing with mouse". 
+
+</details>
+
+## Other assistive boosts
+
+There are several assistive boosts in Minecraft that help automate some actions to make controls as simple as possible. Advanced players may wish to turn some of them off. 
+
+
+<details>
+  <summary>[expand for more details]</summary>
+
+In Mod options -> Basic options:
+* **autoSelectTool**: whether to select a pickaxe for you when you mine (only affects "Toggle mining" in Creative mode)
+* **autoSelectSword** : whether to select a sword for you when you attack
+
+In Mod options -> Advanced options:
+* **radiusDoors**: How close you need to be for a door to automatically open. If you set this to 0, you will turn off auto-door-opening.
+* **ticksBetweenMining**: How long to wait before mining again with "Toggle mining" in Creative mode - the lower the number, the quicker you will mine.
 
 </details>
 
