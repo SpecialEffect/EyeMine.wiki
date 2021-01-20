@@ -8,14 +8,14 @@ If you have someone supporting you while you get set up who can use a physical k
 ## In the EyeMine "Settings" keyboard (gaze controlled)
 Select "Settings" in the EyeMine keyboard and there are two sets of large "+/-" keys to increase/decrease walking and looking speeds.
 
-![A screenshot showing the Settings keyboard](images/settings_keyb.PNG)
+![A screenshot showing the Settings keyboard](https://github.com/SpecialEffect/EyeMine/wiki/images/settings_keyb.PNG)
 
 Your character's walking speed is also affected by the game context - for instance, you walk more slowly round corners and faster in a straight line. This behaviour can be turned off or adjusted in the mod settings (see below).
 
 # Settings within the EyeMine keyboard
 To open the advanced EyeMine settings, right click on the EyeMine keyboard and click "Settings". Here you can change how the keyboard looks, the sound effects, your eye tracker settings, the words in the chat/inventory keyboards, and more. The key settings you might wish to change are described below.
 
-![A screenshot showing the EyeMine settings](images/settings.PNG)
+![A screenshot showing the EyeMine settings](https://github.com/SpecialEffect/EyeMine/wiki/images/settings.PNG)
 
 ## Eye tracker settings
 In the Pointing and Selecting tab, you can change your eye tracker ("Source"), any smoothing applied, and how you wish to make selections. The key selection source determines the input for selecting keys in the keyboard. You may wish you reduce the dwell selection time here, or change to use a switch. The point selection source refers to the input used for performing mouse actions (e.g. dwell or switch).
