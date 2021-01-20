@@ -1,6 +1,6 @@
 EyeMine works directly with several different eye trackers, and can be made compatible with any eye tracker that can be used to control the mouse.  
 
-You will usually choose your eye tracker when asked during the installation process. If you need to change your settings for a different eye tracker, see [EyeMine settings](EyeMine-settings).
+You will usually choose your eye tracker when asked during the installation process. If you need to change your settings later for a different eye tracker, see [EyeMine settings](EyeMine-settings).
 
 ## Low cost gaming eye trackers
 * [**Tobii Eye Tracker 5 ¹**](https://gaming.tobii.com/product/eye-tracker-5/) - listed price (as at Jul-2020) **€229**
