@@ -36,4 +36,4 @@ If you want to customise your experience further, you might change the Startup k
 # Settings within Minecraft
 There are a variety of settings to tweak your game experience, which you can find from the main Minecraft menu by going to Mods, selecting "EyeMine" in the list on the left, and selecting "Config". Some of the more common settings are described below. 
 
-![A screenshot showing the mod options screen](images/mod_options.PNG)
+![A screenshot showing the mod options screen](https://github.com/SpecialEffect/EyeMine/wiki/images/mod_options.PNG)
