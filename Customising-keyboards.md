@@ -1,6 +1,6 @@
+:warning: Customising your own keyboards is for advanced users who are comfortable editing XML files.
 
-## Dynamic keyboards
-You can now more easily edit keyboards and/or create your own, if you're confident with XML. You may wish to do this if you want to adapt one of the built-in keyboards or try out a beta keyboard you've been sent. 
+You may wish to customise your keyboards if you want to adapt one of the built-in keyboards or try out a beta keyboard you've been sent. 
 - Right click on the EyeMine keyboard, and click "Management Console (Settings)". 
 - Change the Startup keyboard to "Custom folder containing dynamic keyboards"
 - Click "Create copy of built-in keyboards"
