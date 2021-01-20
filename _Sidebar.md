@@ -12,7 +12,7 @@
 * [Using switches](Using-switches)
 * [Building in Minecraft](Building)
 * [Troubleshooting FAQs](Troubleshooting-FAQs)
-* [Customising keyboards](Custom-keyboards)
+* [Customising keyboards](Customising-keyboards)
 
 **Technical info:**
 * [System requirements](System-requirements)
