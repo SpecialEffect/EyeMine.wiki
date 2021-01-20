@@ -81,7 +81,7 @@ for vid in video_ids:
     draw.text((75, 10 + int((36 + 5) / 2)), s, font=fnt_b, fill=(255, 255, 255))
 
     img.save('yt/{}.png'.format(vid))
-    img.show()
+    # img.show()
 
     safeProcess("git add yt/{}.png".format(vid))
 
