@@ -41,8 +41,10 @@ for vid in video_ids:
     fnt = ImageFont.truetype("resources/fontm.ttf", 14)
     fnt_b = ImageFont.truetype("resources/fontm.ttf", 18)
 
-    # Load images
+    # Load images    
     img = Image.open(get_image_path(vid))
+    w, h = img.size
+    img = img.resize(((int)(w/h*480), 480))
     w, h = img.size
 
     play = Image.open("resources/play.png")
@@ -80,6 +82,7 @@ for vid in video_ids:
 
     img.save('yt/{}.png'.format(vid))
     img.show()
+
     safeProcess("git add yt/{}.png".format(vid))
 
     print("[![DESCRIPTION](https://github.com/SpecialEffect/EyeMine/wiki/images/yt/{0}.png)](https://www.youtube.com/watch?v={0}&vq=hd1080 \"DESCRIPTION\")\n".format(vid))
