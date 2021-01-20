@@ -21,7 +21,7 @@ If you are spinning round a little too fast (or too slowly) in Minecraft while u
 If you are walking too fast (or too slowly) you can decrease/increase the walking speed with down/up arrow keys on a physical keyboard.
 
 ### I'm not moving at all!
-Check that you haven't accidentally turned your mouse sensitivity down too low. Press the left/right arrow keys on a physical keyboard to adjust. You'll want a number between around -6% and 10%.
+Check that you haven't accidentally turned your mouse sensitivity down too low. Press the left/right arrow keys on a physical keyboard to adjust. You'll want a number between around -10% and 10%.
 
 ### When I look at Minecraft, it exits the game and enters the Minecraft menu. 
 If you are using your eye tracker to control your mouse using your eye tracker's software (for instance EyeMousePlay with MyGaze) then make sure it is not configured to click on dwell. You need to only control the mouse cursor position, with no click actions. 
@@ -43,7 +43,7 @@ Make sure you're moving your eyes, not your head! Look at the Minecraft screen b
 This probably means you are playing the wrong version of Minecraft. You need to select the Forge version with the EyeGaze mod installed. To test, hit Escape -> Mod Options and see if the EyeGaze mod is in the list. If it's not, close Minecraft and start again, making sure you select "forge" in the Minecraft Launcher before hitting the big green PLAY button.
 
 ### Why does night time never come?
-When you create a new world with the EyeMine mod installed, it automatically changes some world settings to make eye gaze playing simpler. If you are more experienced, you may wish to change them back. See [Game settings](Game-settings). 
+When you create a new world with the EyeMine mod installed, by default it automatically changes some world settings to make eye gaze playing simpler. If you are more experienced, you may wish to turn these off while creating a new world. To change them in an existing world, see [Game settings](Game-settings). 
 
 ### Can I use a head mouse to play EyeMine?
 You can use EyeMine with any input device that controls the mouse cursor - for instance a joystick or head mouse. Since EyeMine is primarily designed with eye control in mind, some things might not work quite as well as intended - for instance, you can't move your head as quickly as you move your eyes, so might find your character looking at the ground whenever you look at the EyeMine keyboard. However, we've had several reports of users playing EyeMine with a head mouse without any trouble, so please give it a try! 
@@ -52,11 +52,11 @@ You can use EyeMine with any input device that controls the mouse cursor - for i
 Maybe! Please see [Multiplayer](Multiplayer) for more details. 
 
 ### What can't I do in EyeMine?
-The main limitation is that currently EyeMine supports Minecraft Java Edition v1.11.2, so you won't be able to access things in later editions or play with people who are using later versions. We're working on upgrading to Minecraft Java Edition v1.13 - get in touch if you want to help us with testing. We unfortunately cannot support the Minecraft Windows 10 Edition.
+The main limitation is that currently EyeMine supports Minecraft Java Edition v1.14.4, so you won't be able to access things in later editions or play with people who are using later versions. We unfortunately cannot support the Minecraft Windows 10 Edition.
 
 If you are an expert eye gaze user who is confident with direct pointer control, then you should be able to do everything in Minecraft that anyone else can, but you might not be as fast and some things might take longer. If you're an expert user and you find anything you *can't* do, please let us know and we'll try to help!
 
-Most of our users prefer to only play in Creative Mode, since responding quickly to monsters is difficult. But don't let that stop you if you want a challenge! We have users who play in Survival mode, and we'll love to hear from more survivalists!
+Most of our users prefer to only play in Creative Mode, since responding quickly to monsters is difficult. But don't let that stop you if you want a challenge! We have several users who play in Survival mode, and we'll love to hear from more survivalists!
 
 ### Having problems that aren't answered here?
 Please email [eyemine@specialeffect.org.uk](mailto:eyemine@specialeffect.org.uk) and include details of:
