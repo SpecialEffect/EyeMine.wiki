@@ -13,7 +13,6 @@ If you've previously installed the classic version of EyeMine, please be aware t
 [EyeMine-v2.1.12.zip](https://github.com/SpecialEffect/EyeMine/releases/download/release%2Feyemine_2.1.12/EyeMine-v2.1.12.zip)
 3) Run **1__install_forge(.bat)** to install Minecraft Forge (select "Install client" and "OK")
   _(you can skip this step if you already have an earlier version of EyeMineV2)_
-
 4) Run **2__EyeMineInstaller(.exe)** to install EyeMine
 
 # Detailed guide
@@ -46,6 +45,7 @@ EyeMine uses a custom mod to make changes to Minecraft. For this to work, you ne
 ## Installation notes
 - Open the unzipped *EyeMine-v2.1.12* folder 
 - Run _1__install_forge(.bat)_
+- If you get a Windows Smart Screen warning, click "More info" and "Run anyway"
 - Select "Install client" and "OK"
 - If the installer prompts you to install the Java Runtime, follow the link and install before running the forge installer again.
 
@@ -58,6 +58,7 @@ Finally, you need to install EyeMine itself, which includes eye gaze keyboards, 
 ### Installation notes
 - Open the unzipped *EyeMine-v2.1.12* folder 
 - Run the installer, 2__EyeMineInstaller(.exe)
+- If you get a Windows Smart Screen warning, click "More info" and "Run anyway"
 - Select the eyetracker you plan to use when prompted
 
 ## Get playing!
