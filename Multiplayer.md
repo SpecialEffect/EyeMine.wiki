@@ -44,8 +44,6 @@ On the other computer:
 ## Online servers
 If you are a serious Minecrafter, you may at some point want to join an online server that someone else has set up. (we recommend parental guidance here, as you will be interacting with strangers over the internet - please take appropriate precautions).
 
-Joining online servers with EyeMine is possible if:
-1) the server supports Minecraft Java Edition v1.11.2
-2) the server allows you to run mods (sometimes mods can be used for cheating, so servers might disallow them completely)
+For full functionality, the EyeMine mod needs to be installed on the server as well as your own computer. However, you may find much of the functionality works regardless. To increase compatibility, turn on _serverCompatibilityMode_ in the Advanced mod options (In Minecraft: Mods -> EyeMine -> Config -> Advanced options). This should fix attacking, but for placing blocks you'll need to use your own mouse control to perform left clicks.
 
 Unfortunately EyeMine is **not compatible** with Minecraft Realms, since these do not use the Java Edition.
