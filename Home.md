@@ -17,7 +17,6 @@ EyeMine is unofficial and not approved by Minecraft.
 
 [![YouTube demo](https://github.com/SpecialEffect/EyeMine/wiki/images/promo.png)](https://www.youtube.com/watch?v=YgibEGdjt9Y&vq=hd1080 "EyeMine promo on youtube")
 
-
 [![YouTube demo](https://github.com/SpecialEffect/EyeMine/wiki/images/yt/YgibEGdjt9Y.png)](https://www.youtube.com/watch?v=YgibEGdjt9Y&vq=hd1080 "EyeMine promo on youtube")
 
 ## Access requirements
