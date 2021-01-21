@@ -2,11 +2,9 @@
 
 [![YouTube original promo](https://github.com/SpecialEffect/EyeMine/wiki/images/yt/YgibEGdjt9Y.png)](https://www.youtube.com/watch?v=YgibEGdjt9Y&vq=hd1080 "Original EyeMine promo on youtube")
 
-<!---
-# EyeMineV2 promo
+# EyeMineV2 walkthrough
 
 [![EyeMineV2 walkthrough video on youtube](https://github.com/SpecialEffect/EyeMine/wiki/images/yt/CMZQrZ3U3iI.png)](https://www.youtube.com/watch?v=CMZQrZ3U3iI&vq=hd1080 "EyeMineV2 walkthrough video")
---->
 
 # First time launch 
 [![First time launch video](https://github.com/SpecialEffect/EyeMine/wiki/images/yt/wJ3onyJ6BBQ.png)](https://www.youtube.com/watch?v=wJ3onyJ6BBQ&vq=hd1080 "Video of first time launch on Youtube")
