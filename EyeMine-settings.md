@@ -10,7 +10,7 @@ Jump straight to the most commonly requested settings:
   * [Keyboards](#keyboards)
 
 # Settings within the EyeMine keyboard
-To open the advanced EyeMine settings, right click on the EyeMine keyboard and click "Settings". Here you can change how the keyboard looks, the sound effects, your eye tracker settings, the words in the chat/inventory keyboards, and more. 
+To open the advanced EyeMine settings, right click on the EyeMine keyboard and click "Settings". Here you can change how the keyboard looks, the sound effects, your eye tracker settings, the words in the chat/inventory keyboards, and more. Some of the more common settings are described in more detail below.
 
 ![A screenshot showing the EyeMine settings](https://github.com/SpecialEffect/EyeMine/wiki/images/settings.PNG)
 
