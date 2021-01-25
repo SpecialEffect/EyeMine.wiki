@@ -4,11 +4,16 @@ Since it is not always easy to find out the specification of an older assistive 
 
 If you try EyeMine on an assistive device, please let us know how you get on! [eyemine@specialeffect.org.uk](mailto:eyemine@specialeffect.org.uk)
 
-### Tobii i12
-Unfortunately the graphics card in the Tobii i12 is not modern enough to support Minecraft. 
+### Tobii iSeries Classic (i12/i15, older versions)
+Unfortunately the graphics card in the Tobii Class PCs are not modern enough to support Minecraft. 
 
-### Tobii i12+ 
-We've had success running EyeMine on the Tobii i12+ using Windows control, as detailed at [Setting up Tobii accessibility eye trackers](Setting-up-Tobii-accessibility-eye-trackers).
+### Tobii iSeries+ (i12+/i15+)
+We've had success running EyeMine on the Tobii i12+ using Windows Control. 
+
+### Tobii iSeries (i13/i16, new)
+EyeMine runs well on the newest Tobii iSeries
 
 ### GridPad range
-We've run EyeMine on several GridPads using a MyGaze camera and set up as described at [Setting up MyGaze eye trackers](Setting-up-MyGaze-eye-trackers). 
+We've run EyeMine on several GridPads using a MyGaze camera and using EyeMousePlay. 
+
+
