@@ -1,3 +1,5 @@
+## Installation
+
 ### When I try to run Minecraft I get an error "Failed to download file" 
 
 This is a known Minecraft bug, see <a href="https://github.com/SpecialEffect/EyeMine/wiki/Error:-%22Failed-to-download-file%22">Instructions for Error: "Failed to download file"</a> for how to fix this.
@@ -10,6 +12,7 @@ Due to the fact that EyeMine is a new application Windows will warn people insta
 
 It isn't. Some overly zealous virus scanners mistake the keyboard simulation logic in EyeMine for a keylogger, but there is no nasty stuff in the code (which is all available anyway as the project is 100% open-source).
 
+## Playing EyeMine
 ### I want a faster/slower dwell time
 The dwell settings can be configured in the EyeMine settings menu. Right click on EyeMine to launch the Settings, select Pointing & Selecting -> Selection -> change Key fixation time to complete (ms). You can also configure it to use a switch instead of dwell, as detailed in [Using switches](Using-switches)
 
