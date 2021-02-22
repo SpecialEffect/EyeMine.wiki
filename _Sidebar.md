@@ -7,6 +7,7 @@
 **User guides:**
 * [Installation](Installation)
 * [Get started playing](Get-started-playing)
+* [Using a demo version](Getting-a-Minecraft-account)
 * [EyeMine settings](EyeMine-settings)
 * [Different interaction levels](Different-interaction-levels)
 * [Using switches](Using-switches)
