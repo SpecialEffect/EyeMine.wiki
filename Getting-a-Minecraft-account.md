@@ -1,4 +1,4 @@
-The EyeMine software is completely free and extends Minecraft Java Edition to support eye gaze access. However, you will still need to purchase the Minecraft game yourself in order to play.
+The EyeMine software is completely free and extends Minecraft Java Edition to support eye gaze access. However, you will still need to purchase the Minecraft game yourself in order to play fully.
 
 ## Buying Minecraft: Java Edition
 The simplest way to get started is to just buy the game at https://www.minecraft.net/en-us/store/minecraft-java-edition using a Microsoft account.
