@@ -14,6 +14,7 @@
 * [Building in Minecraft](Building)
 * [Troubleshooting FAQs](Troubleshooting-FAQs)
 * [Customising keyboards](Customising-keyboards)
+* [Different Minecraft versions](Different-Minecraft-versions)
 
 **Technical info:**
 * [System requirements](System-requirements)
