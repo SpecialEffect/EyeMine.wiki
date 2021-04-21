@@ -2,7 +2,7 @@
 
 **[VIDEOS](Videos)**
 
-**[DOWNLOAD ⇩](https://github.com/SpecialEffect/EyeMine/releases/download/release%2Feyemine_2.1.13/EyeMine-v2.1.13.zip)**
+**[DOWNLOAD ⇩](https://github.com/SpecialEffect/EyeMine/releases/download/release%2Feyemine_2.1.14/EyeMine-v2.1.14.zip)**
 
 **User guides:**
 * [Installation](Installation)
