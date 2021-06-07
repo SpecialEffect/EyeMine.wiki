@@ -4,7 +4,7 @@ You may wish to customise your keyboards if you want to adapt one of the built-i
 - Right click on the EyeMine keyboard, and click "Settings".
 - In the Visuals tab, change the Startup keyboard to "Custom folder containing dynamic keyboards"
 - Click "Create copy of built-in keyboards"
-- Select a folder (for instance, "My Documents") where you want the folder of keyboards to be stored.
+- Select a folder where you want the folder of keyboards to be stored (for instance, "My Documents").
 - EyeMine will now load keyboards from your personal copy, and you can go into this folder and make changes!
 
 ### Tips for getting started
