@@ -12,6 +12,9 @@ Due to the fact that EyeMine is a new application Windows will warn people insta
 
 It isn't. Some overly zealous virus scanners mistake the keyboard simulation logic in EyeMine for a keylogger, but there is no nasty stuff in the code (which is all available anyway as the project is 100% open-source).
 
+### I've updated to the new Minecraft Launcher and can't find the EyeMineV2 profile!
+Uninstall and re-install EyeMine and it will be set up for you. All your existing settings will be preserved. If you are not already on the most recent version of EyeMine, take the opportunity to upgrade by just installing the latest version over the top of your existing install. 
+
 ## Playing EyeMine
 ### I want a faster/slower dwell time
 The dwell settings can be configured in the EyeMine settings menu. Right click on EyeMine to launch the Settings, select Pointing & Selecting -> Selection -> change Key fixation time to complete (ms). You can also configure it to use a switch instead of dwell, as detailed in [Using switches](Using-switches)
