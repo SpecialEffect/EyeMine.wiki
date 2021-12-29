@@ -36,3 +36,7 @@ For more information, see [Different interaction levels](Different-interaction-l
 - You need one of the eye-trackers listed here: [Supported eye-trackers](Supported-eye-trackers)
   - Check the requirements of the eyetracker you want to use and make sure your PC meets the spec.
 - Finally, you will need to buy a copy of Minecraft Java Edition or sign up for an account with a free trial - see [Getting a Minecraft account](Getting-a-Minecraft-account)
+
+## Authors
+EyeMine is written by [Kirsty McNaught](https://github.com/kmcnaught/), with the eye gaze interface based on [OptiKey](https://github.com/OptiKey/OptiKey) by [https://github.com/JuliusSweetland](Julius Sweetland).
+
