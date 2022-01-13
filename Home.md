@@ -40,3 +40,4 @@ For more information, see [Different interaction levels](Different-interaction-l
 ## Authors
 EyeMine is written by [Kirsty McNaught](https://github.com/kmcnaught/), with the eye gaze interface based on [OptiKey](https://github.com/OptiKey/OptiKey) by [Julius Sweetland](https://github.com/JuliusSweetland).
 
+![visitors](https://visitor-badge.glitch.me/badge?page_id=SpecialEffect.EyeMine&left_color=green&right_color=red)
