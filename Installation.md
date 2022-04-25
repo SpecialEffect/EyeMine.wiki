@@ -10,7 +10,7 @@ If you've previously installed the classic version of EyeMine, please be aware t
 # Quick guide
 1) Install **Minecraft Java Edition** and log into launcher
 2) Download and unzip the latest installer: 
-[EyeMine-v2.2.2.zip](https://github.com/SpecialEffect/EyeMine/releases/download/release%2Feyemine_2.2.2/EyeMine-v2.2.2.zip)
+[EyeMine-v2.2.5.zip](https://github.com/SpecialEffect/EyeMine/releases/download/release%2Feyemine_2.2.5/EyeMine-v2.2.5.zip)
 3) Run **1__install_forge(.bat)** to install Minecraft Forge (select "Install client" and "OK")
   _(you can skip this step if you already have an earlier version of EyeMineV2)_
 4) Run **2__EyeMineInstaller(.exe)** to install EyeMine
