@@ -1,9 +1,10 @@
-The EyeMine software is completely free and extends Minecraft Java Edition to support eye gaze access. However, you will still need to purchase the Minecraft game yourself in order to play fully.
+The EyeMine software is completely free and extends Minecraft Java Edition to support eye gaze access. However, you will still need to purchase the Minecraft game yourself in order to play fully. 
 
 ## Buying Minecraft: Java Edition
-The simplest way to get started is to just buy the game at https://www.minecraft.net/en-us/store/minecraft-java-edition using a Microsoft account.
 
-:warning: Please be aware that EyeMine is *not* compatible with Minecraft: Windows 10 Edition. If you are an experienced eye gaze user and really want to play this version, please contact eyemine@specialeffect.org.uk for advice on alternative ways to play. For more information, see [Different-Minecraft-versions](Different-Minecraft-versions)
+As of 2022, you only need one account to get access to both Minecraft: Java Edition and Minecraft: Bedrock Edition. If you are on Windows 10 or 11, you can [download Minecraft from the Windows Store](https://www.microsoft.com/store/productId/9NXP44L49SHJ). For older versions of Windows, you can download from the web at [minecraft.net/download](minecraft.net/download).
+
+:warning: Please be aware that EyeMine is *not* compatible with Minecraft: Windows 10 Edition also known as "Bedrock Edition". If you are an experienced eye gaze user and really want to play this version, please contact eyemine@specialeffect.org.uk for advice on alternative ways to play. For more information, see [Different-Minecraft-versions](Different-Minecraft-versions)
 
 ## Trying a demo first
 
