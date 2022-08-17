@@ -10,7 +10,7 @@ You will usually choose your eye tracker when asked during the installation proc
 * **The EyeTribe** - This is no longer for sale 
 
 ## Assistive eye trackers
-* Tobii PC Eye
+* [Tobii PC Eye](https://www.tobiidynavox.com/pages/pceye/)
 * [Tobii PC Eye Mini](https://www.tobiidynavox.com/en-GB/devices/Eye-Gaze-Devices/PCEye-Mini/), [Tobii PC Eye Plus](https://www.tobiidynavox.com/en-GB/devices/Eye-Gaze-Devices/pceye-plus/), [Tobii PCEye Go](http://www.tobiiati-webshop.com/products/tobii-pceye-go)
 * [Tobii REX](http://www.tobii.com/en/eye-experience/buy/buy-rex/)
 * [Tobii X2-30](http://www.tobii.com/en/eye-tracking-research/global/products/hardware/tobii-x2-30-eye-tracker/), [Tobii X2-60](http://www.tobii.com/en/eye-tracking-research/global/products/hardware/tobii-x2-60-eye-tracker/)
