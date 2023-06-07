@@ -40,7 +40,7 @@ Download the latest installer:
 
 Unzip the downloaded file by right clicking on it and selecting "Extract all", or by opening the folder and clicking "Extract all" at the top of the window. 
 
-You will need the files in the resulting *EyeMine-v2.2.14* folder for the following steps.
+You will need the files in the resulting *EyeMine-v2.3.0* folder for the following steps.
 
 ## Minecraft Forge
 EyeMine uses a custom mod to make changes to Minecraft. For this to work, you need to install Minecraft Forge, v1.14.4, which we include in the *EyeMine-v2.3.0* folder.
