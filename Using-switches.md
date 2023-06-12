@@ -12,5 +12,10 @@ This option allows you to use a switch to select keys on the EyeMine keyboard.
 Configure your switch to use an input that isn't used by Minecraft. **Tab** is a good option. 
 Launch EyeMine, right click on the keyboard and select "Settings". On the "Pointing & Selecting" tab -> Selection -> "Key selection source", select "Keyboard key" and choose the "Key selection keyboard key" to match what your switch is set up to use (e.g. Tab). You may also want to change "Point selection source" if you want to use your switch for mouse clicks. Save your changes, and EyeMine will restart. Now you can click on keys by looking at them and clicking your switch. 
 
+## Option 3: single switch for key selection and easy repeats
+This option is the most efficient, but is only suitable if you do not have many accidental switch activations. Set up your switch as the selection source as per the instructions for Option 2, but also turn on "Allow switch activations to repeat last action" in the Settings -> Other tab.
+
+This lets you repeat the last action you selected from the EyeMine keyboard without looking back at the keyboard. You can see this in action in this [video of switch options](https://www.youtube.com/watch?v=p9mAldTeeZA&feature=youtu.be).
+
 ## Multiple switches
 If you are able to use more than one switch, you can combine the above methods to use or set up more switch control. To see which mouse/key commands to use for Minecraft functionality, launch Minecraft and select Options -> Controls. Be warned that if you change any controls here (for instance to match your switch settings) then the corresponding keys in EyeMine won't work any more. 
