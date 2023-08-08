@@ -58,7 +58,9 @@ You can use EyeMine with any input device that controls the mouse cursor - for i
 Maybe! Please see [Multiplayer](Multiplayer) for more details. 
 
 ### What can't I do in EyeMine?
-The main limitation is that currently EyeMine supports Minecraft Java Edition v1.14.4, so you won't be able to access things in later editions or play with people who are using later versions. We unfortunately cannot support the Minecraft Windows 10 Edition.
+The main limitation is that currently EyeMine supports Minecraft Java Edition v1.14.4, so you won't be able to access things in later editions or play with people who are using later versions. If you know how to manage different modpacks, you can find some EyeMine support for other versions at [EyeMine on CurseForge](https://www.curseforge.com/minecraft/modpacks/eyemine-pack). For more information, see [Different Minecraft Versions](Different-Minecraft-versions). 
+
+We unfortunately cannot support the Minecraft Windows 10 Edition as it does not support mods.
 
 If you are an expert eye gaze user who is confident with direct pointer control, then you should be able to do everything in Minecraft that anyone else can, but you might not be as fast and some things might take longer. If you're an expert user and you find anything you *can't* do, please let us know and we'll try to help!
 
